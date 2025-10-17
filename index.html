@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>메가박스 메인</title>
+    <link rel="stylesheet" href="style/index.css">
+    <link rel="stylesheet" href="style/reset.css">
+    <script defer src="Js/index.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+    <!-- 전체 컨테이너 -->
+    <div id="index_container">
+        <!-- 모달 창 영역 시작-->
+        <div id="index_modal">
+            <div class="modal_close"><img src="img/ico-layer-close-g.png" alt=""></div>
+            <div class="modal_page">
+                <div class="modal_slide">
+                    <img id="madal_photo" src="img/modalimg01.jpg" alt="">
+                </div>
+                <div class="slide_btns">
+                    <span class="active"></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <button type="button" id="toggle_btn">&#x23F8;</button>
+                </div>
+            </div>
+        </div>
+        <!-- 모달 창 영역 끝 -->
+        <!-- 헤더 영역 시작-->
+        <div id="index_header">
+            <!-- 헤더 중앙의 로고 -->
+            <div class="header_logo"><a href="#none"><img src="img/logo-white_new2.png" alt="mega_logo"></a></div>
+            <!-- 헤더의 상단 영역 -->
+            <div class="header_top">
+                <!-- 헤더 상단 왼쪽 영역 -->
+                <div class="header_t_l">
+                    <ul>
+                        <li><a href="#none">VIP LOUNGE</a></li>
+                        <li><a href="#none">멤버십</a></li>
+                        <li><a href="#none">고객센터</a></li>
+                    </ul>
+                </div>
+                <!-- 헤더 상단 오른쪽 영역 -->
+                <div class="header_t_r">
+                    <ul>
+                        <li><a href="#none">로그인</a></li>
+                        <li><a href="#none">회원가입</a></li>
+                        <li><a href="megabox.html">빠른예매</a></li>
+                    </ul>
+                </div>
+            </div>
+            <!-- 헤더의 하단 영역 -->
+            <div class="header_bottom">
+                <!-- 헤더 왼쪽 토글 -->
+                <div class="header_l_toggle">
+                    <a href="#" id="header-toggle-btn1"><img src="img/herader_icon01.png" alt=""></a>
+                    <a href="#" id="header-toggle-btn2"><img src="img/herader_icon02.png" alt=""></a>
+                </div>
+                <!-- 헤더 메뉴 -->
+                <div class="header_menu">
+                    <ul>
+                        <li>
+                            <a href="#none">영화</a>
+                            <ul class="aaa">
+                                <li><a href="#none">전체 영화</a></li>
+                            </ul>
+                        </li>
+                        <li>
+                            <a href="#none">예매</a>
+                            <ul class="aaa">
+                                <li><a href="megabox.html">빠른예매</a></li>
+                                <li><a href="#none">상영시간표</a></li>
+                                <li><a href="#none">더 부티크 프라이빗 예매</a></li>
+                            </ul>
+                        </li>
+                        <li>
+                            <a href="#none">극장</a>
+                            <ul class="aaa">
+                                <li><a href="#none">전체극장</a></li>
+                                <li><a href="#none">특별관</a></li>
+                            </ul>
+                        </li>
+                        <li class="menu_blank"></li>
+                        <li>
+                            <a href="#none">이벤트</a>
+                            <ul class="aaa">
+                                <li><a href="#none">진행중 이벤트</a></li>
+                                <li><a href="#none">지난 이벤트</a></li>
+                                <li><a href="#none">당첨자 발표</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="#none">스토어</a></li>
+                        <li>
+                            <a href="#none">혜택</a>
+                            <ul class="aaa">
+                                <li><a href="#none">메가박스 멤버십</a></li>
+                                <li><a href="#none">제휴/할인</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+                <!-- 헤더 오른쪽 토글 -->
+                <div class="header_r_toggle">
+                    <a href="#" ><img src="img/herader_icon03.png" alt=""></a>
+                    <a href="#" id="header-toggle-btn3"><img src="img/herader_icon04.png" alt=""></a>
+                </div>
+            </div>
+        </div>
+        <!-- 헤더 영역 끝 -->
+        <!-- 섹션 영역 시작-->
+        <div id="index_section">
+            <!-- 상단 메인 섹션 -->
+            <div class="section01">
+                <!-- 섹션 제목 -->
+                <h2>박스오피스</h2>
+                <!-- 섹션01 오른쪽 버튼 -->
+                <a href="#none" class="more_movie">더 많은 영화보기</a>
+                <!-- 베스트 영화 -->
+                <div class="best_movie">
+                    <ul>
+                        <li>
+                            <div class="movie_post">
+                                <img src="img/movie01.jpg" alt="영화">
+                                <div class="movie_info">
+                                    <p class="movie_info_text">최강의 두 사람, 다시는 돌아갈 <br> 수 없는 푸른 봄<br> 2006년 봄, 주술고등전문학교<br> 시절의 고죠 사토루와 게토 스구루.<br> 불사의 술식을 가진 주술계 핵심, 텐겐으로부터 의뢰가 도착한다.</p>
+                                    <strong>관람평<span>9.5</span></strong>
+                                </div>
+                            </div>
+                            <div class="movie_btn">
+                                <a href="#none" class="movie_good"><span>♡</span> 1.7k</a>
+                                <a href="#none" class="movie_tiket">예매</a>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="movie_post">
+                                <img src="img/movie02.jpg" alt="영화">
+                                <div class="movie_info">
+                                    <p class="movie_info_text">
+                                        인기 애니메이션'체인소 맨' 첫<br>
+                                        공식 극장판 국내 상륙!<br>
+                                        압도적 배틀 액션이 스크린에서<br>
+                                        폭발한다!<br>
+                                        <br>
+                                        데블헌터로 일하는 소년 '덴지'<br>
+                                        는 조직의 배신으로 죽음에 내
+                                    </p>
+                                    <strong>관람평<span>9.4</span></strong>
+                                </div>
+                            </div>
+                            <div class="movie_btn">
+                                <a href="#none" class="movie_good"><span>♡</span> 3.6k</a>
+                                <a href="#none" class="movie_tiket">예매</a>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="movie_post">
+                                <img src="img/movie03.jpg" alt="영화">
+                                <div class="movie_info">
+                                    <p class="movie_info_text">
+                                       '다 이루었다'는 생각이 들 만큼<br>
+                                        삶에 만족하던 25년 경력의 제지<br>
+                                        전문가 '만수'(이병헌).<br>
+                                        아내'미리'(손예진), 두아이,<br> 
+                                        반려견들과 함께 행복한 일상을 <br>
+                                        보내던 만수는 <br>
+                                        회사로부터 돌연 해고 통보를 받<br>
+                                    </p>
+                                    <strong>관람평<span>8.1</span></strong>
+                                </div>
+                            </div>
+                            <div class="movie_btn">
+                                <a href="#none" class="movie_good"><span>♡</span> 1.1k</a>
+                                <a href="#none" class="movie_tiket">예매</a>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="movie_post">
+                                <img src="img/movie04.jpg" alt="영화">
+                                <div class="movie_info">
+                                    <p class="movie_info_text">
+                                        평범한 수요일,<br>
+                                        어느 마을 학교의 같은 반 학생 17명이 등교하지 않는다.<br>
+                                        그날 새벽 2시 17분, 잠에서 깬<br>
+                                        아이들이 어둠 속으로 달려가<br>
+                                        돌아오지 않았기 때문이다.<br>
+                                    </p>
+                                    <strong>관람평<span>8.5</span></strong>
+                                </div>
+                            </div>
+                            <div class="movie_btn">
+                                <a href="#none" class="movie_good"><span>♡</span> 1.4k</a>
+                                <a href="#none" class="movie_tiket">예매</a>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div id="mouse_icon"><img src="img/ico-mouse.png" alt=""></div>
+            </div>
+            <div class="section02">
+                <div class="curation">
+                    <h2>큐레이션</h2>
+                    <a href="#none">큐레이션 더 보기</a>
+                    <div class="curation_left">
+                        <ul>
+                            <li>
+                                <p><img id="curation_photo" src="img/curation01.jpg" alt=""></p>
+                                <span><img src="img/bg-bage-curation-film.png" alt=""></span>
+                            </li>
+                            <li>
+                                <a href="#none">상세 정보</a>
+                                <a href="#none">예매</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="curation_right">
+                        <p>#필름 소사이어티</p>
+                        <h1 class="curation_title">마작</h1>
+                        <span class="curation_info">
+                            급격한 경제 성장을 이루며 전 세계의 돈이 모이는 1990년대 타이베이,<br>
+                            네 청년 홍어, 소부처, 홍콩 그리고 룬룬은 모든 것을 함께 나눈다는 약속을 하며<br>
+                            청년 갱단을 조직해 한 집에서 살아간다.<br>
+                            
+                            남자친구와 재회하기 위해 무작정 타이베이를 찾았지만 갈 곳이 없어진 프랑스인 마르트.<br>
+                            갱단의 리더 홍어는 마르트를 이용하기 위해 접근하고,<br>
+                            룬룬은 그녀에게 설레는 감정을 느끼기 시작한다.<br>
+                        </span>
+                        <div class="curation_list">
+                            <ul id="curation_btn">
+                                <li>
+                                    <p><img src="img/bg-bage-curation-film-m.png" alt=""></p>
+                                    <a href="#none"><img src="img/curation01.jpg" alt=""></a>
+                                    <span>마작</span>
+                                </li>
+                                <li>
+                                    <p><img src="img/bg-bage-curation-film-m.png" alt=""></p>
+                                    <a href="#none"><img src="img/curation02.jpg" alt=""></a>
+                                    <span>만남의 집</span>
+                                </li>
+                                <li>
+                                    <p><img src="img/bg-bage-curation-classic-m.png" alt=""></p>
+                                    <a href="#none"><img src="img/curation03.jpg" alt=""></a>
+                                    <span>프랑켄슈타인 : 더 뮤지컬</span>
+                                </li>
+                                <li>
+                                    <p><img src="img/bg-bage-curation-film-m.png" alt=""></p>
+                                    <a href="#none"><img src="img/curation04.jpg" alt=""></a>
+                                    <span>연의 편지</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            <div class="section03">
+                <div class="swipe">
+                    <div class="swipe_title"><h2>메가박스 안내</h2></div>
+                    <div class="swipe_menu">
+                        <ul id="swipe_slide">
+                            <li>
+                                <a href="#none"><img src="img/swipe_img01.png" alt=""></a>
+                            </li>
+                            <li>
+                                <a href="#none"><img src="img/swipe_img02.png" alt=""></a>
+                            </li>
+                            <li>
+                                <a href="#none"><img src="img/swipe_img03.png" alt=""></a>
+                            </li>
+                            <li>
+                                <a href="#none"><img src="img/swipe_img04.png" alt=""></a>
+                            </li>
+                            <li>
+                                <a href="#none"><img src="img/swipe_img05.png" alt=""></a>
+                            </li>
+                            <li>
+                                <a href="#none"><img src="img/swipe_img06.png" alt=""></a>
+                            </li>
+                            <li>
+                                <a href="#none"><img src="img/swipe_img07.png" alt=""></a>
+                            </li>
+                            <li>
+                                <a href="#none"><img src="img/swipe_img08.png" alt=""></a>
+                            </li>
+                            <li>
+                                <a href="#none"><img src="img/swipe_img09.png" alt=""></a>
+                            </li>
+                            <li>
+                                <a href="#none"><img src="img/swipe_img10.png" alt=""></a>
+                            </li>
+                        </ul>    
+                    </div>
+                    <button type="button" id="swipe_left_bth"><img src="img/btn-specialtheater-prev.png" alt=""></button>
+                    <button type="button" id="swipe_right_bth"><img src="img/btn-specialtheater-next.png" alt=""></button>
+                </div>
+                <div class="notification">
+                    <span>지점</span>
+                    <strong>|</strong>
+                    <div class="notification_menu">
+                        <ul id="notification_list">
+                            <li>
+                                <a href="#none"><strong>[공지]</strong> [카카오 선물하기] 시스템 점검 일정 안내(10/16) <span>2025.10.15</span></a>
+                            </li>
+                            <li>
+                                <a href="#none"><strong>[고양스타필드]</strong> [고양스타필드] 상영관 리뉴얼 공사 안내 <span>2025.10.13</span></a>
+                            </li>
+                            <li>
+                                <a href="#none"><strong>[군자]</strong> 10/27(월) 현장 서비스 이용 불가 안내 <span>2025.10.15</span></a>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <strong>|</strong>
+                    <a href="#none">더보기&gt;</a>
+                </div>
+            </div>
+        </div>
+        <!-- 섹션 영역 끝 -->
+        <!-- 푸터 영역 시작 -->
+        <div id="index_footer">
+            <footer class="footer-box">
+                <div class="footer-top">
+                    <div class="footer-top-left">
+                        <a href="#">회사소개</a>
+                        <a href="#">인재채용</a>
+                        <a href="#">사회공헌</a>
+                        <a href="#">제휴/광고/부대사업문의</a>
+                        <a href="#">이용약관</a>
+                        <a class="footer-top-a-bold" href="#">위치기반서비스 이용약관</a>
+                        <a class="footer-top-a-bold" href="#">개인정보처리방침</a>
+                        <a href="#">윤리경영</a>
+                    </div>
+                    <div class="footer-top-right">
+                        <button type="button" id="footer-toggle"><i class="fa-solid fa-magnifying-glass"></i>극장찾기</button>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <div class="footer-bottom-left">
+                        <img src="img/logo-opacity_new2.png">
+                        <p>
+                            서울특별시 강남구 테헤란로 87길 22 도심공항터미널 건물 408호 ARS 1544-0070 대표이메일 m.dreamcenter@partner.megabox.co.kr<br>
+                            대표자명 홍정인, 남용석 · 개인정보보호책임자 김수현 · 사업자등록번호 211-86-59478 · 통신판매업신고번호 2025-서울강남-00722<br>
+                            COPYRIGHT © MegaboxJoongAng, Inc. All rights reserved
+                        </p>
+                    </div>
+                    <div class="footer-bottom-right">
+                        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    </div>
+                </div>
+            </footer>
+        </div>
+        <!-- 푸터 영역 끝 -->
+        <!-- 토글 영역 시작 -->
+         <!-- 푸터 토글 -->
+        <div class="footer-toggle-on">
+            <div class="footer-toggle-container">
+                <div class="footer-toggle-top">
+                    <h1>메가박스 극장 찾기</h1>
+                    <a href="#none" id="footer-toggle-close"><i class="fa-solid fa-xmark"></i></a>
+                </div>
+                <ul class="footer-toggle-bottom">
+                    <li>
+                        <p>서울</p>
+                        <div class="location">
+                            <a href="#">강남</a>
+                            <a href="#">강동</a>
+                            <a href="#">구의이스트폴</a>
+                            <a href="#">군자</a>
+                            <a href="#">더부티크목동현대백화점</a>
+                            <a href="#">동대문</a>
+                            <a href="#">마곡</a>
+                            <a href="#">목동</a>
+                            <a href="#">상봉</a>
+                            <a href="#">상암월드컵경기장</a>
+                            <a href="#">성수</a>
+                            <a href="#">센트럴</a>
+                            <a href="#">송파파크하비오</a>
+                            <a href="#">신촌</a>
+                            <a href="#">이수</a>
+                            <a href="#">창동</a>
+                            <a href="#">코엑스</a>
+                            <a href="#">픽처하우스</a>
+                            <a href="#">홍대</a>
+                            <a href="#">화곡</a>
+                            <a href="#">ARTNINE</a>
+                        </div>
+                    </li>
+                    <li>
+                        <p>경기</p>
+                        <div class="location">
+                                <a href="#">고양스타필드</a>
+                                <a href="#">광명AK플라자</a>
+                                <a href="#">광명소하</a>
+                                <a href="#">금정AK플라자</a>
+                                <a href="#">김포한강도시</a>
+                                <a href="#">남양주</a>
+                                <a href="#">남양주현대아울렛스페이스원</a>
+                                <a href="#">동탄</a>
+                                <a href="#">동탄역</a>
+                                <a href="#">미사강변(하남종합운동장)</a>
+                                <a href="#">백석벨라시타</a>
+                                <a href="#">별내</a>
+                                <a href="#">부천스타필드시티</a>
+                                <a href="#">분당</a>
+                                <a href="#">성남모란</a>
+                                <a href="#">수원</a>
+                                <a href="#">수원AK플라자(수원역)</a>
+                                <a href="#">수원남문</a>
+                                <a href="#">수원스타필드</a>
+                                <a href="#">수원인계</a>
+                                <a href="#">수원호매실(휴관)</a>
+                                <a href="#">시흥배곧</a>
+                                <a href="#">시흥정왕</a>
+                                <a href="#">안산중앙</a>
+                                <a href="#">안성중앙</a>
+                                <a href="#">안성스타필드</a>
+                                <a href="#">용인테크노벨리</a>
+                                <a href="#">의정부민락</a>
+                                <a href="#">킨텍스</a>
+                                <a href="#">파주금촌</a>
+                                <a href="#">파주운정</a>
+                                <a href="#">평택비전</a>
+                                <a href="#">하남스타필드</a>
+                        </div>
+                    </li>
+                    <li>
+                        <p>인천</p>
+                        <div class="location">
+                            <a href="#">검단</a>
+                            <a href="#">송도(트리플스트리트)</a>
+                            <a href="#">영종</a>
+                            <a href="#">영종하늘도시</a>
+                            <a href="#">인천논현</a>
+                            <a href="#">인천학익(시티오씨엘)</a>
+                            <a href="#">청라지젤(휴관)</a>
+                        </div>
+                    </li>
+                    <li>
+                        <p>대전/충정/세종</p>
+                        <div class="location">
+                                <a href="#">공주</a>
+                                <a href="#">논산</a>
+                                <a href="#">대전</a>
+                                <a href="#">대전신세계아트앤사이언스</a>
+                                <a href="#">대전유성</a>
+                                <a href="#">대전중앙로</a>
+                                <a href="#">대전현대아울렛</a>
+                                <a href="#">세종(조치원)</a>
+                                <a href="#">세종나성</a>
+                                <a href="#">세종청사</a>
+                                <a href="#">오창</a>
+                                <a href="#">진천</a>
+                                <a href="#">천안</a>
+                                <a href="#">청주사창</a>
+                                <a href="#">청주성안길</a>
+                                <a href="#">청주터미널</a>
+                                <a href="#">충주연수</a>
+                                <a href="#">홍성내포</a>
+                        </div>
+                    </li>
+                    <li>
+                        <p>부산/대구/경상</p>
+                        <div class="location">
+                                <a href="#">경북도청</a>
+                                <a href="#">경산하양</a>
+                                <a href="#">구미강동</a>
+                                <a href="#">김천</a>
+                                <a href="#">남포항</a>
+                                <a href="#">대구세븐밸리(칠곡)</a>
+                                <a href="#">대구신세계(동대구)</a>
+                                <a href="#">대구이시아</a>
+                                <a href="#">대구프리미엄만경관</a>
+                                <a href="#">덕천</a>
+                                <a href="#">마산(경남대)</a>
+                                <a href="#">부산극장</a>
+                                <a href="#">부산대</a>
+                                <a href="#">북대구(칠곡)</a>
+                                <a href="#">사상</a>
+                                <a href="#">삼천포</a>
+                                <a href="#">서면대한</a>
+                                <a href="#">양산</a>
+                                <a href="#">양산증산</a>
+                                <a href="#">울산</a>
+                                <a href="#">정관(휴관)</a>
+                                <a href="#">진주(중안)</a>
+                                <a href="#">창원</a>
+                                <a href="#">창원내서</a>
+                                <a href="#">포항</a>
+                                <a href="#">해운대(장산)</a>
+                                <a href="#">화명</a>
+                        </div>
+                    </li>
+                    <li>
+                        <p>광주/전라</p>
+                        <div class="location">
+                            <a href="#">광주상무</a>
+                            <a href="#">광주하남</a>
+                            <a href="#">목포하당(포르모)</a>
+                            <a href="#">순천</a>
+                            <a href="#">여수웅천</a>
+                            <a href="#">전대(광주)</a>
+                            <a href="#">전주객사</a>
+                            <a href="#">전주혁신</a>
+                            <a href="#">첨단</a>
+                        </div>
+                    </li>
+                    <li>
+                        <p>강원</p>
+                        <div class="location">
+                            <a href="#">남춘천</a>
+                            <a href="#">속초</a>
+                            <a href="#">원주혁신</a>
+                            <a href="#">춘천석사</a>
+                        </div>
+                    </li>
+                    <li>
+                        <p>제주</p>
+                        <div class="location">
+                            <a href="#">제주삼화</a>
+                            <a href="#">제주서귀포</a>
+                            <a href="#">제주아라</a>
+                        </div>
+                    </li>
+                </ul>
+
+            </div>
+        </div>
+        <!-- 헤더 토글 -->
+         <div class="header-toggle-1-on">
+            <div class="header-toggle-1-container">
+                <h2>SITEMAP</h2>
+                <div class="header-toggle-1-listbox1">
+                    <p class="listbox-title">영화</p>
+                    <ul class="listbox-list">
+                        <li><a href="#">전체영화</a></li>
+                    </ul>
+                </div>
+                <div class="header-toggle-1-listbox2">
+                    <p class="listbox-title">예매</p>
+                    <ul class="listbox-list">
+                        <li><a href="megabox.html">빠른예매</a></li>
+                        <li><a href="#">상영시간표</a></li>
+                        <li><a href="#">더 부티크 프라이빗 예매</a></li>
+                    </ul>
+                </div>
+                <div class="header-toggle-1-listbox3">
+                    <p class="listbox-title">극장</p>
+                    <ul class="listbox-list">
+                        <li><a href="#">전체극장</a></li>
+                        <li><a href="#">특별관</a></li>
+                    </ul>
+                </div>
+                <div class="header-toggle-1-listbox4">
+                    <p class="listbox-title">이벤트</p>
+                    <ul class="listbox-list">
+                        <li><a href="#">진행중 이벤트</a></li>
+                        <li><a href="#">지난 이벤트</a></li>
+                        <li><a href="#">당첨자발표</a></li>
+                    </ul>
+                </div>
+                <div class="header-toggle-1-listbox5">
+                    <p class="listbox-title">스토어</p>
+                    <ul class="listbox-list">
+                        <li><a href="#">새로운 상품</a></li>
+                        <li><a href="#">메가티켓</a></li>
+                        <li><a href="#">팝콘/음료/굿즈</a></li>
+                        <li><a href="#">포인트몰</a></li>
+                    </ul>
+                </div>
+                <div class="header-toggle-1-listbox6">
+                    <p class="listbox-title">나의 메가박스</p>
+                    <ul class="listbox-list">
+                        <li><a href="#">나의 메가박스 홈</a></li>
+                        <li><a href="#">예매/구매내역</a></li>
+                        <li><a href="#">영화관람권</a></li>
+                        <li><a href="#">스토어교환권</a></li>
+                        <li><a href="#">할인/제휴쿠폰</a></li>
+                        <li><a href="#">멤버쉽포인트</a></li>
+                        <li><a href="#">나의 무비스토리</a></li>
+                        <li><a href="#">나의 이벤트 응모내역</a></li>
+                        <li><a href="#">나의 문의내역</a></li>
+                        <li><a href="#">자주쓰는 할인카드</a></li>
+                        <li><a href="#">회원정보</a></li>
+                    </ul>
+                </div>
+                <div class="header-toggle-1-listbox7">
+                    <p class="listbox-title">혜택</p>
+                    <ul class="listbox-list">
+                        <li><a href="#">멤버십 안내</a></li>
+                        <li><a href="#">VIP LOUNGE</a></li>
+                        <li><a href="#">제휴/할인</a></li>
+                    </ul>
+                </div>
+                <div class="header-toggle-1-listbox8">
+                    <p class="listbox-title">고객센터</p>
+                    <ul class="listbox-list">
+                        <li><a href="#">고객센터 홈</a></li>
+                        <li><a href="#">자주묻는질문</a></li>
+                        <li><a href="#">공지사항</a></li>
+                        <li><a href="#">1:1문의</a></li>
+                        <li><a href="#">단체/대관문의</a></li>
+                        <li><a href="#">분실물문의</a></li>
+                    </ul>
+                </div>
+                <div class="header-toggle-1-listbox9">
+                    <p class="listbox-title">회사소개</p>
+                    <ul class="listbox-list">
+                        <li><a href="#">메가박스소개</a></li>
+                        <li><a href="#">사회공헌</a></li>
+                        <li><a href="#">홍보자료</a></li>
+                        <li><a href="#">제휴/부대사업문의</a></li>
+                        <li><a href="#">온라인제보센터</a></li>
+                        <li><a href="#">IR자료</a></li>
+                        <li><a href="#">인재채용</a></li>
+                        <li><a href="#">윤리경영</a></li>
+                    </ul>
+                </div>
+                <div class="header-toggle-1-listbox10">
+                    <p class="listbox-title">이용정책</p>
+                    <ul class="listbox-list">
+                        <li><a href="#">이용약관</a></li>
+                        <li><a href="#">위치기반서비스 이용약관</a></li>
+                        <li><a href="#">개인정보처리방침</a></li>
+                        <li><a href="#">스크린수배정에관한기준</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <!-------------------------- 좌측 2번 토글 -------------------------------------------->
+        <div class="header-toggle-2-on">
+            <div class="header-toggle-2-container">
+                <button class="booked">예매율 순</button>
+                <button class="people">메가박스 관객순</button>
+                <div class="header-toggle-2-flexbox">
+                    <div class="header-toggle-2-left">
+                        <img id="change-img" src="img/어쩔수가없다.jpg">
+                        <ol>
+                            <li class="booked-list1">어쩔수가없다</li>
+                            <li class="booked-list2">극장판 체인소 맨:레제편</li>
+                            <li class="booked-list3">보스</li>
+                            <li class="booked-list4">워킹맨</li>
+                            <li class="booked-list5">극장판 귀멸의 칼날: 무한성편</li>
+                        </ol>
+                    </div>
+                    <div class="header-toggle-2-right">
+                        <input type="text" placeholder="영화를 검색하세요">
+                        <a href="#"><i class="fa-solid fa-magnifying-glass"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!------------------------------ 우측 토글 -------------------------------------------->
+        <div class="header-toggle-3-on">
+            <div class="header-toggle-3-container">
+                <p>영화를 사랑하는 당신을 위한 꼭 맞는 혜택까지 확인해 보세요!</p>
+                <button type="button">로그인</button>
+                <a href="#">혹시 아직 회원이 아니신가요?</a>
+            </div>
+        </div>
+        <!-- 토글 영역 끝 -->
+
+    </div>
+</body>
+</html>

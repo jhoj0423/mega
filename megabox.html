@@ -1,0 +1,1300 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>메가박스</title>
+    <link rel="stylesheet" href="style/megabox.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+    <div id="contain-all">
+        <!-- 모달 -->
+        <div class="modal">
+            <div class="modal-top">
+                <span>알림</span>
+            </div>
+            <div class="modal-middle">
+                <p id="modal-text"></p>
+            </div>
+            <div class="modal-bottom">
+                <button id="modal-close-btn">확인</button> 
+            </div>
+        </div>
+        <div class="modal2">
+            <div class="modal-top2">
+                <span>알림</span>
+            </div>
+            <div class="modal-middle2">
+                <p id="modal-text2">선택하신 좌석을 모두 취소하고 다시 선택하시겠습니까?</p>
+            </div>
+            <div class="modal-bottom2">
+                <button id="modal-close-btn2">취소</button> 
+                <button id="modal-close-btn3">확인</button> 
+            </div>
+        </div>
+        <div class="overlay">
+        </div>
+        <!-- -------- -->
+        <div class="header-line-make">
+            <header class="header-box">
+                <div class="header-top">
+                    <div class="header-top-left">
+                        <a href="#">VIP LOUNGE</a>
+                        <a href="#">멤버쉽</a>
+                        <a href="#">고객센터</a>
+                    </div>
+                    <div class="header-top-right">
+                        <a href="#">로그인</a>
+                        <a href="#">회원가입</a>
+                        <a href="#">빠른예매</a>
+                    </div>
+                </div>
+                <div class="header-bottom">
+                    <div class="header-bottom-left">
+                        <a href="#" id="header-toggle-btn1"><i class="fa-solid fa-bars"></i></a>
+                        <a href="#" id="header-toggle-btn2"><i class="fa-solid fa-magnifying-glass"></i></a>
+                    </div>
+                    <div class="header-bottom-center">
+                        <a href="#" class="menu-hover1">영화</a>
+                        <a href="#" class="menu-hover2">예매</a>
+                        <a href="#" class="menu-hover3">극장</a>
+                        <div class="top-logo">
+                            <a href="index.html">
+                                <img src="img/logo_new2.png"></button>
+                            </a>
+                        </div>
+                        <a href="#" class="menu-hover4">이벤트</a>
+                        <a href="#">스토어</a>
+                        <a href="#" class="menu-hover5">혜택</a>
+                    </div>
+                    <div class="header-bottom-right">
+                        <a href="#"><i class="fa-solid fa-calendar-days"></i></a>
+                        <a href="#"id="header-toggle-btn3"><i class="fa-regular fa-user"></i></a>
+                    </div>
+                </div>
+            </header> 
+        </div>
+        <!-------------------------- 좌측 1번 토글 -------------------------------------------->
+        <div class="header-toggle-1-on">
+            <div class="header-toggle-1-container">
+                <h2>SITEMAP</h2>
+                <div class="header-toggle-1-listbox1">
+                    <p class="listbox-title">영화</p>
+                    <ul class="listbox-list">
+                        <li><a href="#">전체영화</a></li>
+                    </ul>
+                </div>
+                <div class="header-toggle-1-listbox2">
+                    <p class="listbox-title">예매</p>
+                    <ul class="listbox-list">
+                        <li><a href="#">빠른예매</a></li>
+                        <li><a href="#">상영시간표</a></li>
+                        <li><a href="#">더 부티크 프라이빗 예매</a></li>
+                    </ul>
+                </div>
+                <div class="header-toggle-1-listbox3">
+                    <p class="listbox-title">극장</p>
+                    <ul class="listbox-list">
+                        <li><a href="#">전체극장</a></li>
+                        <li><a href="#">특별관</a></li>
+                    </ul>
+                </div>
+                <div class="header-toggle-1-listbox4">
+                    <p class="listbox-title">이벤트</p>
+                    <ul class="listbox-list">
+                        <li><a href="#">진행중 이벤트</a></li>
+                        <li><a href="#">지난 이벤트</a></li>
+                        <li><a href="#">당첨자발표</a></li>
+                    </ul>
+                </div>
+                <div class="header-toggle-1-listbox5">
+                    <p class="listbox-title">스토어</p>
+                    <ul class="listbox-list">
+                        <li><a href="#">새로운 상품</a></li>
+                        <li><a href="#">메가티켓</a></li>
+                        <li><a href="#">팝콘/음료/굿즈</a></li>
+                        <li><a href="#">포인트몰</a></li>
+                    </ul>
+                </div>
+                <div class="header-toggle-1-listbox6">
+                    <p class="listbox-title">나의 메가박스</p>
+                    <ul class="listbox-list">
+                        <li><a href="#">나의 메가박스 홈</a></li>
+                        <li><a href="#">예매/구매내역</a></li>
+                        <li><a href="#">영화관람권</a></li>
+                        <li><a href="#">스토어교환권</a></li>
+                        <li><a href="#">할인/제휴쿠폰</a></li>
+                        <li><a href="#">멤버쉽포인트</a></li>
+                        <li><a href="#">나의 무비스토리</a></li>
+                        <li><a href="#">나의 이벤트 응모내역</a></li>
+                        <li><a href="#">나의 문의내역</a></li>
+                        <li><a href="#">자주쓰는 할인카드</a></li>
+                        <li><a href="#">회원정보</a></li>
+                    </ul>
+                </div>
+                <div class="header-toggle-1-listbox7">
+                    <p class="listbox-title">혜택</p>
+                    <ul class="listbox-list">
+                        <li><a href="#">멤버십 안내</a></li>
+                        <li><a href="#">VIP LOUNGE</a></li>
+                        <li><a href="#">제휴/할인</a></li>
+                    </ul>
+                </div>
+                <div class="header-toggle-1-listbox8">
+                    <p class="listbox-title">고객센터</p>
+                    <ul class="listbox-list">
+                        <li><a href="#">고객센터 홈</a></li>
+                        <li><a href="#">자주묻는질문</a></li>
+                        <li><a href="#">공지사항</a></li>
+                        <li><a href="#">1:1문의</a></li>
+                        <li><a href="#">단체/대관문의</a></li>
+                        <li><a href="#">분실물문의</a></li>
+                    </ul>
+                </div>
+                <div class="header-toggle-1-listbox9">
+                    <p class="listbox-title">회사소개</p>
+                    <ul class="listbox-list">
+                        <li><a href="#">메가박스소개</a></li>
+                        <li><a href="#">사회공헌</a></li>
+                        <li><a href="#">홍보자료</a></li>
+                        <li><a href="#">제휴/부대사업문의</a></li>
+                        <li><a href="#">온라인제보센터</a></li>
+                        <li><a href="#">IR자료</a></li>
+                        <li><a href="#">인재채용</a></li>
+                        <li><a href="#">윤리경영</a></li>
+                    </ul>
+                </div>
+                <div class="header-toggle-1-listbox10">
+                    <p class="listbox-title">이용정책</p>
+                    <ul class="listbox-list">
+                        <li><a href="#">이용약관</a></li>
+                        <li><a href="#">위치기반서비스 이용약관</a></li>
+                        <li><a href="#">개인정보처리방침</a></li>
+                        <li><a href="#">스크린수배정에관한기준</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <!-------------------------- 좌측 2번 토글 -------------------------------------------->
+        <div class="header-toggle-2-on">
+            <div class="header-toggle-2-container">
+                <button class="booked">예매율 순</button>
+                <button class="people">메가박스 관객순</button>
+                <div class="header-toggle-2-flexbox">
+                    <div class="header-toggle-2-left">
+                        <img id="change-img" src="img/어쩔수가없다.jpg">
+                        <ol>
+                            <li class="booked-list1">어쩔수가없다</li>
+                            <li class="booked-list2">극장판 체인소 맨:레제편</li>
+                            <li class="booked-list3">보스</li>
+                            <li class="booked-list4">워킹맨</li>
+                            <li class="booked-list5">극장판 귀멸의 칼날: 무한성편</li>
+                        </ol>
+                    </div>
+                    <div class="header-toggle-2-right">
+                        <input type="text" placeholder="영화를 검색하세요">
+                        <a href="#"><i class="fa-solid fa-magnifying-glass"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!------------------------------ 우측 토글 -------------------------------------------->
+        <div class="header-toggle-3-on">
+            <div class="header-toggle-3-container">
+                <p>영화를 사랑하는 당신을 위한 꼭 맞는 혜택까지 확인해 보세요!</p>
+                <button type="button">로그인</button>
+                <a href="#">혹시 아직 회원이 아니신가요?</a>
+            </div>
+        </div>
+        <!------------------------------nav 호버 시 메뉴들 ----------------------------->
+        <div class="menu-box">
+            <div class="menu-box-1">
+                <a href="#">전체 영화</a>
+            </div>
+            <div class="menu-box-2">
+                <a href="#">빠른예매</a>
+                <a href="#">상영시간표</a>
+                <a href="#">더 부티크 프라이빗 예매</a>
+            </div>
+            <div class="menu-box-3">
+                <a href="#">전체극장</a>
+                <a href="#">특별관</a>
+            </div>
+            <div class="menu-box-4">
+                <a href="#">진행중 이벤트</a>
+                <a href="#">지난 이벤트</a>
+                <a href="#">당첨자 발표</a>
+            </div>
+            <div class="menu-box-5">
+                <a href="#">메가박스 멤버쉽</a>
+                <a href="#">제휴/할인</a>
+            </div>
+        </div>
+        <!------------------------- 헤더 끝 섹션 시작--------------------------------->
+            <div class="section-top-box">
+                <div class="section-top">
+                    <p>
+                        <i class="fa-solid fa-house"></i>
+                    </p>
+                    <span>></span>
+                    <a href="#">예매</a>
+                    <span>></span> 
+                    <a href="#">빠른예매</a> 
+                </div>
+            </div>
+            <section class="section-box">
+                <h2>빠른예매</h2>
+                <div class="section-bottom">
+                     <div class="section-left">
+                        <div class="section-left-top">
+                            <p>관람인원선택</p>
+                            <button type="button" id="reset-btn"><i class="fa-solid fa-repeat"></i>초기화</button>
+                        </div>
+                        <div class="section-left-middle">
+                            <ul>
+                                <li class="adult">성인
+                                    <button type="button" class="adult-minus" onclick="minus(1)"><i class="fa-solid fa-minus"></i></button><span id="adult-count">0</span><button type="button" class="adult-plus" onclick="plus(1)"><i class="fa-solid fa-plus"></i></button>
+                                </li>
+                                <li class="adult">청소년
+                                    <button type="button" class="teen-minus" onclick="minus(2)"><i class="fa-solid fa-minus"></i></button><span id="teen-count">0</span><button type="button" class="teen-plus" onclick="plus(2)"><i class="fa-solid fa-plus"></i></button>
+                                </li>
+                                <li class="adult">경로
+                                    <button type="button" class="senior-minus" onclick="minus(3)"><i class="fa-solid fa-minus"></i></button><span id="senior-count">0</span><button type="button" class="senior-plus" onclick="plus(3)"><i class="fa-solid fa-plus"></i></button>
+                                </li>
+                                <li class="adult">우대
+                                    <button type="button" class="discount-minus" onclick="minus(4)"><i class="fa-solid fa-minus"></i></button><span id="discount-count">0</span><button type="button" class="discount-plus" onclick="plus(4)"><i class="fa-solid fa-plus"></i></button>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="section-left-bottom">
+                            <!-- 1회용 모달 -->
+                            <div class="modal-oneuse">
+                                <p><i class="fa-solid fa-up-long"></i></p>
+                                <p>관람인원을 선택하십시오</p>
+                            </div>
+                            <div class="left-content">
+                                <h2>SCREEN</h2>
+                                <div id="seat-table">
+                                    <table id="spel"></table>
+                                    <table id="table" border="1"></table>
+                                </div>
+                            </div>
+                        </div>
+                        
+                    </div>
+                    <div class="right-content">
+                        <!-- 제목 영역 -->
+                        <div class="title-area">
+                            <div class="ageimg"><img src="img/15_40x40.png" alt="15이용가능"></div>
+                            <div class="movie-title">
+                                <h2>어쩔수가없다</h2>
+                                <p>2D</p>
+                            </div>  
+                        </div>
+                        <!-- 정보 영역 -->
+                        <div class="info-area">                            
+                            <!-- 정보 텍스트 -->
+                            <div class="info">
+                                <h4>강남대로(씨티)</h4>
+                                <p>1관</p>
+                                <span>2025.10.01(수)</span>
+                                <div class="info-time">
+                                    <a href="#none" id="t-menu">11:45~14:13 <span>▼</span></a>
+                                    <ul class="time-menu">
+                                        <li><span>11:45~14:13</span></li>
+                                        <li><span>12:50~15:18</span></li>
+                                        <li><span>14:30~16:58</span></li>
+                                        <li><span>15:60~18:08</span></li>
+                                        <li><span>17:15~19:43</span></li>
+                                        <li><span>18:30~20:58</span></li>
+                                        <li><span>20:05~22:33</span></li>
+                                        <li><span>22:20~23:48</span></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <!-- 정보 포스터 -->
+                            <div class="info-img"><img src="img/moviepost.jpg" alt=""></div>
+                        </div>
+                        <!-- 좌석 영역 -->
+                        <div class="seat-area">
+                            <!-- 좌석 상태 영역 -->
+                            <div class="person-type">
+                                <ul>
+                                    <li>
+                                        <div class="choice"></div>
+                                        <span>선택</span>
+                                    </li>
+                                    <li>
+                                        <div class="finish"></div>
+                                        <span>예매완료</span>
+                                    </li>
+                                    <li>
+                                        <div class="impossible">X</div>
+                                        <span>선택불가</span>
+                                    </li>
+                                    <li>
+                                        <div class="nomal"></div>
+                                        <span>일반</span>
+                                        </li>
+                                    <li>
+                                        <div class="disabled"></div>
+                                        <span>장애인석</span>
+                                    </li>
+                                </ul>
+                            </div>
+                            <!-- 선택 좌석 -->
+                            <div class="seat-num">
+                                <p>선택좌석</p>
+                                <div class="my-seat">
+                                    <div class="seat all">-</div>
+                                    <div class="seat all">-</div>
+                                    <div class="seat all">-</div>
+                                    <div class="seat all">-</div>
+                                    <div class="seat all">-</div>
+                                    <div class="seat all">-</div>
+                                    <div class="seat all">-</div>
+                                    <div class="seat all">-</div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- 가격 영역 -->
+                        <div class="pay-area">
+                            <div class="count">
+                                <span><em></em></span>
+                                <div class="pay">
+                                    <p>최종 결제 금액</p>
+                                    <div class="money">
+                                        <strong>0</strong>
+                                        <span>원</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="btn-group">
+                            <a href="#none" id="backBtn">이전</a>
+                            <a href="#none" id="nextBtn">다음</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+         <!-------------------------------푸터 토글------------------------------------------>
+        <div class="footer-toggle-on">
+            <div class="footer-toggle-container">
+                <div class="footer-toggle-top">
+                    <h1>메가박스 극장 찾기</h1>
+                    <a href="#none" id="footer-toggle-close"><i class="fa-solid fa-xmark"></i></a>
+                </div>
+                <ul class="footer-toggle-bottom">
+                    <li>
+                        <p>서울</p>
+                        <div class="location">
+                            <a href="#">강남</a>
+                            <a href="#">강동</a>
+                            <a href="#">구의이스트폴</a>
+                            <a href="#">군자</a>
+                            <a href="#">더부티크목동현대백화점</a>
+                            <a href="#">동대문</a>
+                            <a href="#">마곡</a>
+                            <a href="#">목동</a>
+                            <a href="#">상봉</a>
+                            <a href="#">상암월드컵경기장</a>
+                            <a href="#">성수</a>
+                            <a href="#">센트럴</a>
+                            <a href="#">송파파크하비오</a>
+                            <a href="#">신촌</a>
+                            <a href="#">이수</a>
+                            <a href="#">창동</a>
+                            <a href="#">코엑스</a>
+                            <a href="#">픽처하우스</a>
+                            <a href="#">홍대</a>
+                            <a href="#">화곡</a>
+                            <a href="#">ARTNINE</a>
+                        </div>
+                    </li>
+                    <li>
+                        <p>경기</p>
+                        <div class="location">
+                                <a href="#">고양스타필드</a>
+                                <a href="#">광명AK플라자</a>
+                                <a href="#">광명소하</a>
+                                <a href="#">금정AK플라자</a>
+                                <a href="#">김포한강도시</a>
+                                <a href="#">남양주</a>
+                                <a href="#">남양주현대아울렛스페이스원</a>
+                                <a href="#">동탄</a>
+                                <a href="#">동탄역</a>
+                                <a href="#">미사강변(하남종합운동장)</a>
+                                <a href="#">백석벨라시타</a>
+                                <a href="#">별내</a>
+                                <a href="#">부천스타필드시티</a>
+                                <a href="#">분당</a>
+                                <a href="#">성남모란</a>
+                                <a href="#">수원</a>
+                                <a href="#">수원AK플라자(수원역)</a>
+                                <a href="#">수원남문</a>
+                                <a href="#">수원스타필드</a>
+                                <a href="#">수원인계</a>
+                                <a href="#">수원호매실(휴관)</a>
+                                <a href="#">시흥배곧</a>
+                                <a href="#">시흥정왕</a>
+                                <a href="#">안산중앙</a>
+                                <a href="#">안성중앙</a>
+                                <a href="#">안성스타필드</a>
+                                <a href="#">용인테크노벨리</a>
+                                <a href="#">의정부민락</a>
+                                <a href="#">킨텍스</a>
+                                <a href="#">파주금촌</a>
+                                <a href="#">파주운정</a>
+                                <a href="#">평택비전</a>
+                                <a href="#">하남스타필드</a>
+                        </div>
+                    </li>
+                    <li>
+                        <p>인천</p>
+                        <div class="location">
+                            <a href="#">검단</a>
+                            <a href="#">송도(트리플스트리트)</a>
+                            <a href="#">영종</a>
+                            <a href="#">영종하늘도시</a>
+                            <a href="#">인천논현</a>
+                            <a href="#">인천학익(시티오씨엘)</a>
+                            <a href="#">청라지젤(휴관)</a>
+                        </div>
+                    </li>
+                    <li>
+                        <p>대전/충정/세종</p>
+                        <div class="location">
+                                <a href="#">공주</a>
+                                <a href="#">논산</a>
+                                <a href="#">대전</a>
+                                <a href="#">대전신세계아트앤사이언스</a>
+                                <a href="#">대전유성</a>
+                                <a href="#">대전중앙로</a>
+                                <a href="#">대전현대아울렛</a>
+                                <a href="#">세종(조치원)</a>
+                                <a href="#">세종나성</a>
+                                <a href="#">세종청사</a>
+                                <a href="#">오창</a>
+                                <a href="#">진천</a>
+                                <a href="#">천안</a>
+                                <a href="#">청주사창</a>
+                                <a href="#">청주성안길</a>
+                                <a href="#">청주터미널</a>
+                                <a href="#">충주연수</a>
+                                <a href="#">홍성내포</a>
+                        </div>
+                    </li>
+                    <li>
+                        <p>부산/대구/경상</p>
+                        <div class="location">
+                                <a href="#">경북도청</a>
+                                <a href="#">경산하양</a>
+                                <a href="#">구미강동</a>
+                                <a href="#">김천</a>
+                                <a href="#">남포항</a>
+                                <a href="#">대구세븐밸리(칠곡)</a>
+                                <a href="#">대구신세계(동대구)</a>
+                                <a href="#">대구이시아</a>
+                                <a href="#">대구프리미엄만경관</a>
+                                <a href="#">덕천</a>
+                                <a href="#">마산(경남대)</a>
+                                <a href="#">부산극장</a>
+                                <a href="#">부산대</a>
+                                <a href="#">북대구(칠곡)</a>
+                                <a href="#">사상</a>
+                                <a href="#">삼천포</a>
+                                <a href="#">서면대한</a>
+                                <a href="#">양산</a>
+                                <a href="#">양산증산</a>
+                                <a href="#">울산</a>
+                                <a href="#">정관(휴관)</a>
+                                <a href="#">진주(중안)</a>
+                                <a href="#">창원</a>
+                                <a href="#">창원내서</a>
+                                <a href="#">포항</a>
+                                <a href="#">해운대(장산)</a>
+                                <a href="#">화명</a>
+                        </div>
+                    </li>
+                    <li>
+                        <p>광주/전라</p>
+                        <div class="location">
+                            <a href="#">광주상무</a>
+                            <a href="#">광주하남</a>
+                            <a href="#">목포하당(포르모)</a>
+                            <a href="#">순천</a>
+                            <a href="#">여수웅천</a>
+                            <a href="#">전대(광주)</a>
+                            <a href="#">전주객사</a>
+                            <a href="#">전주혁신</a>
+                            <a href="#">첨단</a>
+                        </div>
+                    </li>
+                    <li>
+                        <p>강원</p>
+                        <div class="location">
+                            <a href="#">남춘천</a>
+                            <a href="#">속초</a>
+                            <a href="#">원주혁신</a>
+                            <a href="#">춘천석사</a>
+                        </div>
+                    </li>
+                    <li>
+                        <p>제주</p>
+                        <div class="location">
+                            <a href="#">제주삼화</a>
+                            <a href="#">제주서귀포</a>
+                            <a href="#">제주아라</a>
+                        </div>
+                    </li>
+                </ul>
+
+            </div>
+        </div>
+        <!------------------------- 섹션 끝 푸터 시작--------------------------------->
+        <div class="footer-line-make">
+            <footer class="footer-box">
+                <div class="footer-top">
+                    <div class="footer-top-left">
+                        <a href="#">회사소개</a>
+                        <a href="#">인재채용</a>
+                        <a href="#">사회공헌</a>
+                        <a href="#">제휴/광고/부대사업문의</a>
+                        <a href="#">이용약관</a>
+                        <a class="footer-top-a-bold" href="#">위치기반서비스 이용약관</a>
+                        <a class="footer-top-a-bold" href="#">개인정보처리방침</a>
+                        <a href="#">윤리경영</a>
+                    </div>
+                    <div class="footer-top-right">
+                        <button type="button" id="footer-toggle"><i class="fa-solid fa-magnifying-glass"></i>극장찾기</button>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <div class="footer-bottom-left">
+                        <img src="img/logo-opacity_new2.png">
+                        <p>
+                            서울특별시 강남구 테헤란로 87길 22 도심공항터미널 건물 408호 ARS 1544-0070 대표이메일 m.dreamcenter@partner.megabox.co.kr<br>
+                            대표자명 홍정인, 남용석 · 개인정보보호책임자 김수현 · 사업자등록번호 211-86-59478 · 통신판매업신고번호 2025-서울강남-00722<br>
+                            COPYRIGHT © MegaboxJoongAng, Inc. All rights reserved
+                        </p>
+                    </div>
+                    <div class="footer-bottom-right">
+                        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </div>
+    
+    <!-- 섹션 시작 -->
+    
+    
+    
+
+    <script>
+        /* 검은 화면 모달 */
+        let modalOneuse = document.querySelector('.modal-oneuse')
+        /* 검은 모달 창 클릭시 안보이게 */
+        modalOneuse.addEventListener('click',()=>{
+            modalOneuse.style.display='none'
+        })
+
+        /* 좌석 갯수에 대한 함수 */
+        let adultCount = 0;
+        let teenCount = 0;
+        let seniorCount = 0;
+        let discountCount = 0;
+        let total = 0;
+        let totalValue = 0;
+
+        let adult = document.querySelector('#adult-count');   // 버튼 사이 성인 스팬
+        let teen = document.querySelector('#teen-count');    // 버튼 사이 청소년 스팬
+        let senior = document.querySelector('#senior-count');   // 버튼 사이 경로 스팬
+        let discount = document.querySelector('#discount-count');   // 버튼 사이 우대 스팬
+        
+
+        function minus(num){/* num 번째 마이너스 버튼 클릭시 */
+            if(superI>0){
+                console.log('마이너스 모달창')
+                modalOn2.style.display='block'
+            }else{
+                
+            
+            if(num === 1 && adultCount>0){
+                    adultCount--
+                }else if(num === 2 && teenCount>0){
+                    teenCount--
+                }else if(num === 3 && seniorCount>0){
+                    seniorCount--
+                }else if(num === 4 && discountCount>0){
+                    discountCount--
+                }else{
+
+                }
+
+            total = adultCount+teenCount+seniorCount+discountCount;
+            console.log(num+'번째 마이너스 버튼');
+            console.log(total+'total');
+            adult.innerHTML=adultCount;
+            teen.innerHTML=teenCount;
+            senior.innerHTML=seniorCount;
+            discount.innerHTML=discountCount;
+            seatTable(total)
+            for(let i=0; i<=total ; i++){
+                
+                mySeat[i].textContent='-'
+                mySeat[i].style.backgroundColor="#aaa"
+            }
+            mySeat[total].style.backgroundColor="#333"
+            result.splice(0,8)
+            console.log(result)
+            
+            
+            superI=0
+            if(superI < total){
+                    nextBtn.style.backgroundColor="#aaa"
+                    nextBtn.style.color="#eee"
+                }else{
+
+                }
+                money.innerHTML=0;
+                moneyResult=0;
+                payPeople.innerHTML=''
+                payPeopleResult01=''
+                payPeopleResult02=''
+                payPeopleResult03=''
+                payPeopleResult04=''
+            }
+            
+            
+                
+        }
+        function plus(num){/* num 번째 플러스 버튼 클릭시 */
+            if(superI>0){
+                console.log('마이너스 모달창')
+                modalOn2.style.display='block'
+            }else{
+                
+            
+                if(num === 1 && total<8){
+                        adultCount++
+                    }else if(num === 2 && total<8){
+                        teenCount++
+                    }else if(num === 3 && total<8){
+                        seniorCount++
+                    }else if(num === 4 && total<8){
+                        discountCount++
+                    }else{
+
+                    }
+
+                total = adultCount+teenCount+seniorCount+discountCount;
+                adult.innerHTML=adultCount;
+                teen.innerHTML=teenCount;
+                senior.innerHTML=seniorCount;
+                discount.innerHTML=discountCount;
+                seatTable(total)
+                for(let i=0; i<total ; i++){
+                    mySeat[i].style.backgroundColor="#aaa"
+                    mySeat[i].textContent='-'
+                }
+                result.splice(0,8)
+                superI=0
+                if(superI < total){
+                        nextBtn.style.backgroundColor="#aaa"
+                        nextBtn.style.color="#eee"
+                    }else{
+
+                    }
+                money.innerHTML=0;
+                moneyResult=0;
+
+                if(total===1){
+                    modalOneuse.style.display = 'none';
+                    
+                }else if(total < 8){
+                    
+                }else{
+                    modalText.textContent = "인원선택은 총 8명까지 가능합니다"
+                    modalOn.style.display = 'block';
+                    overlay.style.display = 'block';
+                }
+                
+                if(num === 3 && seniorCount===1){
+                    modalOneuse.style.display = 'none';
+                    modalText.innerHTML = `◆경로 : 만 65세 이상(신분증)<br><br>경로요금은 만65세 이상 고객에게만 적용되며,
+                                            상영관 입장 시 본인신분증을 제시해 주시기 바랍니다.(*미지참시 입장 제한)
+                                            <br><br>*경로선택 시 추가 할인이 제한될 수 있습니다`
+                    modalOn.style.display = 'block';
+                    overlay.style.display = 'block';
+                }else if(num === 4 && discountCount===1){
+                    modalOneuse.style.display = 'none';
+                    modalText.innerHTML =  `※만 65세이상 고객님께서는 [경로]발권 부탁드립니다(*지점별 상이)<br><br>
+                                            ◆우대요금은 장애인 고객에게 적용되며, 상영관 입장 시 본인확인 증빙서류를 제시해 주시기 바랍니다.<br>
+                                            (미지참 시 입장 제한)<br><br>
+                                            -장애인 : 복지카드<br>
+                                            -국가유공자 : 국가유공자증<br><br>
+                                            위 항목 외 지점별 우대요금 추가적용 대상은 직원확인 후 발권이 가능합니다.<br>
+                                            *우대선택 시 추가 할인이 제한될 수 있습니다.<br>
+                                            *국가유공자증에 한하여, 국가유공자 유족증 등은 할인이 불가합니다.`  
+                    modalOn.style.display = 'block';
+                    overlay.style.display = 'block';
+                    payPeople.innerHTML=''
+                    payPeopleResult01=''
+                    payPeopleResult02=''
+                    payPeopleResult03=''
+                    payPeopleResult04=''
+                }
+            }
+        }
+        /* 테이블 함수 */
+        let spel = document.getElementById('spel'); /* 스펠링이 들어가는 가로 테이블 */
+        let seat = Array.from(Array(10),() => new Array(10).fill('')); /* 좌석 번호를 넣기위한 배열 */
+        let table = document.getElementById('table');
+        let tableResult = ''
+        let seatAll = document.getElementById('seat-table');
+        let Spelling=['A','B','C','D','E','F','G','H','I','J']/* 테이블 왼쪽 스펠링 */
+        let numbers = 1;
+
+        /* 버튼 누르기전에 만들어져 있을 테이블 시작------------------------------- */
+        SpellingResult='' /* 스펠 부분에 만들어질 테이블 */
+            
+            for(let i=0;i<Spelling.length;i++){
+                SpellingResult+=`<tr style="border: 1px solid black;"><td>${Spelling[i]}</td></tr>`
+            }
+
+            spel.innerHTML=SpellingResult;
+
+            /* 위 seat배열 안에 좌석 번호 배열넣어주기 */
+            for(let i=0; i<seat.length ;i++){
+                    for(let j=0; j<seat[i].length;j++){
+                        seat[i][j]=numbers++
+                    }
+                    numbers=1
+                };
+            /* 좌석 번호 테이블 만들어주기 */
+            for(let i=0; i<seat.length;i++){
+                        tableResult += `<tr>`
+                        for(let j=0; j<seat[i].length; j++){
+                            
+                            tableResult+=`<td onclick="chk(${i},${j})">${seat[i][j]}</td>`
+                        }
+                        tableResult += `</tr>`
+                    }
+            table.innerHTML=tableResult; 
+        /* 버튼 누르기전에 만들어져 있을 테이블 끝------------------------------- */
+
+        /* 테이블이 인원버튼 누르면 바뀌게 */
+        function seatTable(total){
+            console.log(total+'테이블에 적용되는 토탈')
+            SpellingResult='' /* 스펠 부분에 만들어질 테이블 */
+            
+            for(let i=0;i<Spelling.length;i++){
+                SpellingResult+=`<tr style="border: 1px solid black;"><td>${Spelling[i]}</td></tr>`
+            }
+
+            spel.innerHTML=SpellingResult;
+
+            tableResult = ''
+                if(total===1){
+                    for(let i=0; i<seat.length;i++){
+                        tableResult += `<tr>`
+                        for(let j=0; j<seat[i].length; j++){
+                            if(j%2===1){
+                                tableResult+=`<td class="noneSeat">-</td>`
+                            }else{
+                                tableResult+=`<td onclick="chk(${i},${j})">${seat[i][j]}</td>`
+                            }
+                            let number01 = i
+                            let number02 = j
+                        }
+                        tableResult += `</tr>`
+                    } 
+
+                }else{
+                    for(let i=0; i<seat.length;i++){
+                        tableResult += `<tr>`
+                        for(let j=0; j<seat[i].length; j++){
+                            
+                            tableResult+=`<td onclick="chk(${i},${j})">${seat[i][j]}</td>`
+                            let number01 = i
+                            let number02 = j
+                        }
+                        tableResult += `</tr>`
+                    } 
+                    
+                }
+            table.innerHTML=tableResult;
+            
+        }
+
+        
+        let result = new Array(total); /* 선택한 좌표 번호가 들어갈 배열 */
+        let mySeat = document.querySelectorAll('.seat'); /* 내가 선택한좌석 오른쪽에 */
+        let money = document.querySelector('.money strong');
+        let moneyResult = 0;
+        let superI = 0;
+        let powerI01 = 0;
+        let powerI02 = 0;
+        let powerI03 = 0;
+        let powerI04 = 0;
+        let payPeople = document.querySelector('.count > span')
+        let payPeopleResult01 = '';
+        let payPeopleResult02 = '';
+        let payPeopleResult03 = '';
+        let payPeopleResult04 = '';
+        let nextBtn =document.getElementById('nextBtn')
+
+        /* 좌석 테이블 좌표를 선택시 발생 함수 */
+        function chk(number01,number02){
+            let seatChoice = document.querySelectorAll('#table tr'); /* 선택한 좌표의 가로줄 */
+            let seatChoice02 = document.querySelectorAll('#table tr td'); /* 선택한 좌표 */
+            
+            console.log(number01,number02,'선택한 좌표 번호')
+            console.log(total+'좌표 선택시의 토탈값')
+            if(seatChoice02[(number01*10)+number02].classList.contains('change')){/* 좌석 중복 선택시 초기화 */
+                seatChoice02[(number01*10)+number02].classList.remove('change')/* 선택한 좌표의 클래스 제거 */
+                
+                for(let i=0;i<8;i++){
+                    if(mySeat[i].textContent===Spelling[number01]+seat[number01][number02]){
+                        
+                        
+                        
+                        mySeat[i].textContent="-"
+                        mySeat[i].style.backgroundColor="#aaa"
+                    }
+                }
+                result.splice(result.indexOf(Spelling[number01]+seat[number01][number02]),1)
+                for(let i=0; i<1;i++){
+                    if(discountCount !=0 && discountCount-powerI01>0){
+                        moneyResult-=8000
+                        superI--
+                        powerI01++
+                        
+                    }else if(seniorCount !=0 && seniorCount-powerI02>0){
+                        moneyResult-=9000
+                        superI--
+                        powerI02++
+                        
+                    }else if(teenCount !=0 && teenCount-powerI03>0){
+                        moneyResult-=14000
+                        superI--
+                        powerI03++
+                    }
+                    else if(adultCount !=0 && adultCount-powerI04>0){
+                        moneyResult-=16000
+                        superI--
+                        powerI04++
+                    }else{
+
+                    }
+                    
+                }
+                console.log(superI)
+                console.log(total)
+                if(superI < total){
+                    nextBtn.style.backgroundColor="#aaa"
+                    nextBtn.style.color="#eee"
+                }else{
+
+                }
+            }else if(result.length<8 && result.length<total){/* 선택 한적 없는 좌석 선택시 */
+                
+                console.log(result+"아아")
+                console.log(total)
+                
+                result.push(`${Spelling[number01]+seat[number01][number02]}`) /* result 함수에 선택좌석 배열로 추가 */
+           
+                seatChoice02[(number01*10)+number02].classList.add('change') /* 선택한 좌표의 클래스 추가 */
+                for(let i=0;i<result.length;i++){
+                    
+                    mySeat[i].textContent = `${result[i]}`
+                    mySeat[i].style.backgroundColor="blueviolet"
+                    
+                }
+                for(let i=total;i>result.length && i>0;i--){
+                    console.log(i+'나머지 아이')
+                    console.log(mySeat)
+                    mySeat[i-1].textContent = '-'
+                    mySeat[i-1].style.backgroundColor="#aaa"
+                    
+                }
+                for(let i=0; i<result.length;i++){
+                    console.log(adultCount+'adultCount')
+                    
+                    if(adultCount != 0 && adultCount-superI>0){
+                        moneyResult+=16000
+                        superI++
+                        payPeopleResult01=`성인${adultCount}`
+                    }else if(teenCount != 0 && teenCount-(superI-adultCount)>0){
+                        moneyResult+=14000
+                        superI++
+                        payPeopleResult02=`청소년${teenCount}`
+                    }else if(seniorCount !=0 && seniorCount-(superI-(adultCount+teenCount))>0){
+                        moneyResult+=9000
+                        superI++
+                        payPeopleResult03=`경로${seniorCount}`
+                    }else if(discountCount !=0 && discountCount-(superI-(adultCount+teenCount+seniorCount))>0){
+                        moneyResult+=8000
+                        superI++
+                        payPeopleResult04=`우대${discountCount}`
+                    }else{
+
+                    }
+                    break;
+                }
+                console.log(superI+'superI')
+                console.log(total+'total')
+                if(superI===total){
+                    nextBtn.style.backgroundColor="yellowgreen"
+                    nextBtn.style.color="#fff"
+                }else{
+
+                }
+                for(let i=0; i<result.length;i++){
+                    if(adultCount != 0 && adultCount-superI>0 && powerI04>0){
+                        powerI04--
+                    }else if(teenCount != 0 && teenCount-(superI-adultCount)>0 && powerI03>0){
+                        powerI03--
+                    }else if(seniorCount !=0 && seniorCount-(superI-(adultCount+teenCount))>0 && powerI02>0){
+                        powerI02--
+                    }else if(discountCount !=0 && discountCount-(superI-(adultCount+teenCount+seniorCount))>0 && powerI01>0){
+                        powerI01--
+                    }else{
+
+                    }
+                    break;
+                }
+
+            }else{
+                modalOneuse.style.display = 'none';
+                modalText.innerHTML = `좌석 선택이 완료 되었습니다.`
+                modalOn.style.display = 'block';
+                overlay.style.display = 'block';
+            }
+            /* 최종결제 금액 */
+            money.innerHTML=moneyResult;
+            /* 최종결제 금액 상단  */
+            payPeople.innerHTML=`${payPeopleResult01} ${payPeopleResult02} ${payPeopleResult03} ${payPeopleResult04}`;
+        }
+        //--------------------------------------초기화 버튼-----------------------------------
+        let resetBtn = document.querySelector('#reset-btn');
+        resetBtn.addEventListener('click',()=>{
+            seatChoice = document.querySelectorAll('#table tr'); /* 선택한 좌표의 가로줄 */
+            seatChoice02 = document.querySelectorAll('#table tr td'); /* 선택한 좌표 */
+            total = 0;
+            adultCount = 0;
+            teenCount = 0;
+            seniorCount = 0;
+            discountCount = 0;
+            moneyResult=0;
+            superI=0;
+            powerI01=0;
+            powerI02=0;
+            powerI03=0;
+            powerI04=0;
+            payPeople.innerHTML=''
+            payPeopleResult01=''
+            payPeopleResult02=''
+            payPeopleResult03=''
+            payPeopleResult04=''
+            result.splice(0)
+            for(let i=0;i<seatChoice02.length;i++){
+                seatChoice02[i].classList.remove('active')
+                console.log(seatChoice02[i].classList)
+            }
+            for(let i=0;i<8;i++){
+                mySeat[i].textContent="-"
+                mySeat[i].style.backgroundColor="#333"
+            }
+            money.textContent="0"
+            nextBtn.style.backgroundColor="#aaa"
+            nextBtn.style.color="#eee"
+            plus()
+        })
+
+             //모달 관련 
+        let modalOn = document.querySelector('.modal');
+        let overlay = document.querySelector('.overlay')
+        let modalText = document.querySelector('#modal-text')
+        let modalCloseBtn = document.querySelector('#modal-close-btn');
+        
+        let modalOn2 = document.querySelector('.modal2');
+        let overlay2 = document.querySelector('.overlay')
+        let modalText2 = document.querySelector('#modal-text2')
+        let modalCloseBtn2 = document.querySelector('#modal-close-btn2');
+        let modalCloseBtn3 = document.querySelector('#modal-close-btn3');
+
+        // 모달 닫기 버튼------------------------------------------------------------
+        modalCloseBtn.addEventListener('click',()=>{
+            modalOn.style.display = 'none'
+            modalOn.style.display = 'none'
+            overlay.style.display = 'none'
+        })
+        modalCloseBtn2.addEventListener('click',()=>{
+            modalOn2.style.display = 'none'
+            modalOn2.style.display = 'none'
+            overlay2.style.display = 'none'
+        })
+        modalCloseBtn3.addEventListener('click',(num)=>{
+            modalOn2.style.display = 'none'
+            modalOn2.style.display = 'none'
+            overlay2.style.display = 'none'
+            if(num === 1 && adultCount>0){
+                    adultCount--
+                }else if(num === 2 && teenCount>0){
+                    teenCount--
+                }else if(num === 3 && seniorCount>0){
+                    seniorCount--
+                }else if(num === 4 && discountCount>0){
+                    discountCount--
+                }else{
+
+                }
+
+            total = adultCount+teenCount+seniorCount+discountCount;
+            console.log(num+'번째 마이너스 버튼');
+            console.log(total+'total');
+            adult.innerHTML=adultCount;
+            teen.innerHTML=teenCount;
+            senior.innerHTML=seniorCount;
+            discount.innerHTML=discountCount;
+            seatTable(total)
+            for(let i=0; i<=total ; i++){
+                
+                mySeat[i].textContent='-'
+                mySeat[i].style.backgroundColor="#aaa"
+            }
+            mySeat[total].style.backgroundColor="#333"
+            result.splice(0,8)
+            console.log(result)
+            
+            
+            superI=0
+            if(superI < total){
+                    nextBtn.style.backgroundColor="#aaa"
+                    nextBtn.style.color="#eee"
+                }else{
+
+                }
+                money.innerHTML=0;
+                moneyResult=0;
+                payPeople.innerHTML=''
+                payPeopleResult01=''
+                payPeopleResult02=''
+                payPeopleResult03=''
+                payPeopleResult04=''
+            
+        })
+
+
+
+        //-----------------------------------------------토글------------------------------------------------
+
+        // -------------------------------헤더 좌측 1번 토글----------------------------------------
+        let headerLeftToggleBtn1 = document.querySelector('#header-toggle-btn1');
+        let headerLeftToggleBox1 = document.querySelector('.header-toggle-1-on');
+        let headerLeftToggleFont1 = document.querySelector('.fa-solid.fa-bars')
+        headerLeftToggleBtn1.addEventListener('click',()=>{
+            headerLeftToggleBox1.classList.toggle('active');
+            headerLeftToggleFont1.classList.toggle('active');
+            console.log(headerLeftToggleBox1)
+        })
+        // -------------------------------헤더 좌측 2번 토글 ----------------------------------------
+        let headerLeftToggleBtn2 = document.querySelector('#header-toggle-btn2');
+        let headerLeftToggleBox2 = document.querySelector('.header-toggle-2-on');
+        let headerLeftToggleFont2 = document.querySelector('.fa-solid.fa-magnifying-glass')
+            headerLeftToggleBtn2.addEventListener('click',()=>{
+            headerLeftToggleBox2.classList.toggle('active');
+            headerLeftToggleFont2.classList.toggle('active');
+        })
+
+        let bookRank = document.querySelector('.booked');
+        let peopleRank = document.querySelector('.people');
+        let changeImg = document.querySelector('#change-img');
+        let bookList1 = document.querySelector('.booked-list1');
+        let bookList2 = document.querySelector('.booked-list2');
+        let bookList3 = document.querySelector('.booked-list3');
+        let bookList4 = document.querySelector('.booked-list4');
+        let bookList5 = document.querySelector('.booked-list5');
+
+        bookRank.addEventListener('click',()=>{
+
+            changeImg.src = "img/어쩔수가없다.jpg"
+            bookList1.textContent = '어쩔수가없다'
+            bookList2.textContent = '극장판 체인소 맨:레제편'
+            bookList3.textContent = '보스'
+            bookList4.textContent = '워킹맨'
+            bookList5.textContent = '극장판 귀멸의 칼날:무한성편'
+        })
+        peopleRank.addEventListener('click',()=>{
+            changeImg.src = "img/f1.jpg"
+            bookList1.textContent = 'F1 더 무비'
+            bookList2.textContent = '좀비딸'
+            bookList3.textContent = '극장판 귀멸의 칼날:무한성편'
+            bookList4.textContent = '진격의 거인 완결편 더 라스트 어택'
+            bookList5.textContent = '하얼빈'
+        })
+            bookList1.addEventListener('mouseover',()=>{
+                if(bookList1.textContent == '어쩔수가없다'){
+                    changeImg.src = "img/어쩔수가없다.jpg"
+                }else  changeImg.src = "img/f1.jpg"
+            })
+            bookList2.addEventListener('mouseover',()=>{
+                if(bookList2.textContent == '극장판 체인소 맨:레제편'){
+                    changeImg.src = "img/체인소맨.jpg"
+                }else  changeImg.src = "img/좀비딸.jpg"
+            })
+            bookList3.addEventListener('mouseover',()=>{
+                if(bookList3.textContent == '보스'){
+                    changeImg.src = "img/보스.jpg"
+                }else  changeImg.src = "img/귀칼.jpg"
+            })
+            bookList4.addEventListener('mouseover',()=>{
+                if(bookList4.textContent == '워킹맨'){
+                    changeImg.src = "img/워킹맨.jpg"
+                }else  changeImg.src = "img/진격거.jpg"
+            })
+            bookList5.addEventListener('mouseover',()=>{
+                if(bookList5.textContent == '극장판 귀멸의 칼날:무한성편'){
+                    changeImg.src = "img/귀칼.jpg"
+                }else  changeImg.src = "img/하얼빈.jpg"
+            })
+
+            //-----------------------------헤더 우측 토글------------------------------------------
+
+        let headerRightToggleBtn = document.querySelector('#header-toggle-btn3');
+        let headerRightToggleBox = document.querySelector('.header-toggle-3-on');
+        let headerRightToggleFont = document.querySelector('.fa-solid.fa-user');
+            headerRightToggleBtn.addEventListener('click',()=>{
+            headerRightToggleBox.classList.toggle('active');
+            headerRightToggleFont.classList.toggle('active');
+        })
+
+        //----------------------------------------네비 메뉴--------------------------------------------
+
+
+        
+        //--------------------------------------------------------------------------보류-
+        // 클래스명 통일하기
+        //nav 텍스트 
+         let menuHover1 = document.querySelector('.menu-hover1');
+         let menuHover2 = document.querySelector('.menu-hover2');
+         let menuHover3 = document.querySelector('.menu-hover3');
+         let menuHover4 = document.querySelector('.menu-hover4');
+         let menuHover5 = document.querySelector('.menu-hover5');
+        // // 메뉴박스
+         let menuBox = document.querySelector('.menu-box');
+        // // 메뉴 내용
+         let menuBoxIn1 = document.querySelector('.menu-box-1');
+         let menuBoxIn2 = document.querySelector('.menu-box-2');
+         let menuBoxIn3 = document.querySelector('.menu-box-3');
+         let menuBoxIn4 = document.querySelector('.menu-box-4');
+         let menuBoxIn5 = document.querySelector('.menu-box-5');
+        
+
+
+        // //호버 시 메뉴바와 해당 a태그 텍스트 디스플레이 블럭
+        menuHover1.addEventListener('mouseover',()=>{
+             menuBox.classList.add('active')
+             menuBoxIn1.classList.add('active')
+         })
+         menuHover2.addEventListener('mouseover',()=>{
+             menuBox.classList.add('active')
+             menuBoxIn2.classList.add('active')
+         })
+         menuHover3.addEventListener('mouseover',()=>{
+             menuBox.classList.add('active')
+             menuBoxIn3.classList.add('active')
+         })
+         menuHover4.addEventListener('mouseover',()=>{
+             menuBox.classList.add('active')
+             menuBoxIn4.classList.add('active')
+         })
+         menuHover5.addEventListener('mouseover',()=>{
+             menuBox.classList.add('active')
+             menuBoxIn5.classList.add('active')
+         })
+
+        //마우스 아웃 시 
+        // 현재 상황 마우스 호버 시 생성까지 확인
+        // 근데 삭제 조건인 메뉴호버와 메뉴박스에 마우스가 들어가 있으면 삭제안됨
+        // 그래서 호버1에 마우스오버로 메뉴창을 띄우고, 마우스 이동경로를 메뉴창을 타고 다른 호버로 들어가면 텍스트가 삭제되지않고 쌓임
+        // 배열사용? 
+
+
+
+                 menuHover1.addEventListener('mouseout',()=>{
+                 if(!menuBox.matches(':hover') && !menuHover1.matches(':hover')){
+                     menuBox.classList.remove('active')
+                     menuBoxIn1.classList.remove('active')
+                 }
+                 }
+             )
+                 menuHover2.addEventListener('mouseout',()=>{
+                 if(!menuBox.matches(':hover') && !menuHover2.matches(':hover')){
+                     menuBox.classList.remove('active')
+                     menuBoxIn2.classList.remove('active')
+                 }
+             }
+             )
+                 menuHover3.addEventListener('mouseout',()=>{
+                 if(!menuBox.matches(':hover') && !menuHover3.matches(':hover')){
+                     menuBox.classList.remove('active')
+                     menuBoxIn3.classList.remove('active')
+                 }
+             }
+             )
+                 menuHover4.addEventListener('mouseout',()=>{
+                 if(!menuBox.matches(':hover') && !menuHover4.matches(':hover')){
+                     menuBox.classList.remove('active')
+                     menuBoxIn4.classList.remove('active')
+                 }
+             }
+             )
+                 menuHover5.addEventListener('mouseout',()=>{
+                 if(!menuBox.matches(':hover') && !menuHover5.matches(':hover')){
+                     menuBox.classList.remove('active')
+                     menuBoxIn5.classList.remove('active')
+                 }
+             }
+             )
+        //---------------------------------------------------------------------------------------
+        
+        //--------------------------------------푸터 토글---------------------------------------------------
+
+        let footerToggleBtn = document.querySelector('#footer-toggle');
+        let footerToggleBox = document.querySelector('.footer-toggle-on');
+            footerToggleBtn.addEventListener('click',()=>{
+            footerToggleBox.classList.toggle('active');
+        })
+        let footerToggleClose = document.querySelector('#footer-toggle-close');
+            footerToggleClose.addEventListener('click',()=>{
+            footerToggleBox.classList.remove('active');
+            })
+        
+
+        /* info 부분 시간 선택창 */
+        let tMenu=document.querySelector('#t-menu');
+        let tMenu02=document.querySelector('#t-menu span');
+        let timeMenu=document.querySelector('.time-menu');
+
+        tMenu.addEventListener('click',()=>{
+            timeMenu.classList.toggle('active')
+            if(tMenu02.textContent === "▼"){
+                tMenu02.textContent = "▲"
+            }else{
+                tMenu02.textContent = "▼"
+            }
+        })
+
+
+
+    </script>
+</body>
+</html>

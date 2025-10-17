@@ -1,0 +1,944 @@
+@charset "UTF-8";
+
+/* 바디 영역 */
+body{
+    background-color: #eee;
+}
+
+/* 전체 컨테이너 */
+#index_container{
+    width: 1920px;
+    background-color: #ccc;
+    margin: 0 auto;
+    position: relative;
+}
+/* 모달 영역 시작*/
+#index_container #index_modal{
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    width: 350px;
+    height: 350px;
+    background-color: #fff;
+    border-radius: 10px;
+    z-index: 300;
+    transform: translate(-50%,-50%);
+    padding: 20px;
+}
+#index_container #index_modal .modal_page{
+    width: 100%;
+    height: 100%;
+    
+}
+#index_container #index_modal .modal_close{
+    background-color: transparent;
+    border-radius: 50%;
+    position: absolute;
+    top: -15px;
+    right: -18px;
+    width: 40px;
+    height: 40px;
+    color: #fff;
+    text-align: center;
+    line-height: 38px;
+    font-weight: bold;
+    font-size: 25px;
+    cursor: pointer;
+}
+#index_container #index_modal .modal_page .modal_slide{
+    width: 100%;
+    height: 250px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+#index_container #index_modal .modal_page .modal_slide img{
+    width: 100%;
+    height: 100%;
+}
+#index_container #index_modal .modal_page .slide_btns{
+    height: 20px;
+    margin-top: 20px;
+    text-align: center;
+}
+#index_container #index_modal .modal_page .slide_btns > span{
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: #fff;
+    border: 1px solid #333;
+}
+#index_container #index_modal .modal_page .slide_btns #toggle_btn{
+    background-color: #fff;
+    color: #503396;
+    border: none;
+    cursor: pointer;
+}
+#index_container #index_modal .modal_page .slide_btns .active{
+    transform: scale(1.3);
+    background-color: #503396;
+    border: none;
+}
+
+
+/* 모달 영역 끝 */
+
+/* 헤더 영역 시작 */
+#index_container #index_header{
+    width: 100%;
+    background-color: #222;
+    position: relative;
+}
+/* 헤더 로고 */
+#index_container #index_header .header_logo{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+/* 헤더 상단 영역 */
+#index_container #index_header .header_top{
+    display: flex;
+    justify-content: space-between;
+    width: 1100px;
+    padding: 10px 20px;
+    margin: 0 auto;
+}
+/* 헤더 상단영역 좌,우 영역 */
+#index_container #index_header .header_top .header_t_l ul,
+#index_container #index_header .header_top .header_t_r ul{
+    display: flex;
+}
+#index_container #index_header .header_top .header_t_l ul li,
+#index_container #index_header .header_top .header_t_r ul li{
+    margin: 0 5px;
+}
+#index_container #index_header .header_top .header_t_l ul li a,
+#index_container #index_header .header_top .header_t_r ul li a{
+    color: #888;
+    font-size: 14px;
+    padding: 0;
+}
+
+/* 헤더 하단 영역 */
+#index_container #index_header .header_bottom{
+    display: flex;
+    justify-content: space-between;
+    width: 1100px;
+    margin: 0 auto;
+    padding: 10px;
+    padding-bottom: 0;
+}
+/* 헤더 좌,우 토글 */
+#index_container #index_header .header_bottom .header_l_toggle,
+#index_container #index_header .header_bottom .header_r_toggle{
+    width: 100px;
+    text-align: center;
+}
+#index_container #index_header .header_bottom .header_l_toggle a,
+#index_container #index_header .header_bottom .header_r_toggle a{
+    display: inline-block;
+    width: 35px;
+    height: 30px;
+    line-height: 30px;
+}
+#index_container #index_header .header_bottom .header_l_toggle a img,
+#index_container #index_header .header_bottom .header_r_toggle a img{
+    padding: 5px;
+    width: 100%;
+    height: 100%;
+    line-height: 30px;
+}
+
+
+/* 헤더 메뉴 영역 */
+#index_container #index_header .header_bottom .header_menu > ul{
+    display: flex;
+    justify-content: space-between;
+    width: 800px;
+}
+#index_container #index_header .header_bottom .header_menu > ul > li{
+    width: 60px;
+    text-align: center;
+    height: 40px;
+}
+#index_container #index_header .header_bottom .header_menu > ul .menu_blank{
+    width: 250px;
+}
+#index_container #index_header .header_bottom .header_menu > ul > li > a{ 
+    color: #fff;
+    font-size: 20px;
+}
+#index_container #index_header .header_bottom .header_menu .aaa{
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 1920px;
+    background-color: rgba(42, 42, 42, 0.8);
+    padding: 15px;
+    z-index: 100;
+
+}
+/* 호버 메뉴 위치 */
+#index_container #index_header .header_bottom .header_menu > ul > li:nth-child(1) .aaa{
+    padding-left: 500px;
+}
+#index_container #index_header .header_bottom .header_menu > ul > li:nth-child(2) .aaa{
+    padding-left: 580px;
+}
+#index_container #index_header .header_bottom .header_menu > ul > li:nth-child(3) .aaa{
+    padding-left: 720px;
+}
+#index_container #index_header .header_bottom .header_menu > ul > li:nth-child(5) .aaa{
+    padding-left: 1020px;
+}
+#index_container #index_header .header_bottom .header_menu > ul > li:nth-child(7) .aaa{
+    padding-left: 1230px;
+}
+#index_container #index_header .header_bottom .header_menu .aaa > li{
+    padding-right: 10px;
+}
+#index_container #index_header .header_bottom .header_menu .aaa > li >a{
+    color: #fff;
+}
+
+
+/* 메뉴 호버 */
+#index_container #index_header .header_bottom .header_menu .aaa > li >a:hover{
+    border-bottom: 1px solid #fff;
+}
+#index_container #index_header .header_bottom .header_menu > ul > li:hover{
+    border-bottom: 2px solid #fff;
+}
+#index_container #index_header .header_bottom .header_menu > ul > li:hover .aaa{
+    display: flex;
+}
+/* 헤더 영역 끝---------------------------------------------------------------------- */
+
+/* 섹션 영역 시작 */
+#index_container #index_section{
+    background-color: #333;
+}
+/* 상단 메인 섹션 영역 */
+#index_container #index_section .section01{
+    width: 1100px;
+    height: 700px;
+    margin: 0 auto;
+    padding: 15px;
+    text-align: center;
+    position: relative;
+    padding-top: 60px;
+}
+/* 섹션01 제목 */
+#index_container #index_section .section01 h2{
+    display: inline-block;
+    color: #fff;
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 10px;
+}
+/* 섹션01 오른쪽 버튼 */
+#index_container #index_section .section01 > a{
+    position: absolute;
+    top: 100px;
+    right: 50px;
+    color: #aaa;
+}
+#index_container #index_section .section01 > a:hover{
+    border-bottom: 1px solid #aaa;
+}
+#index_container #index_section .section01 > a::after{
+    content: '+';
+    position: absolute;
+    top: 0;
+    left: 110%;
+
+}
+#index_container #index_section .section01 .best_movie{
+    margin-top: 50px;
+}
+#index_container #index_section .section01 .best_movie > ul{
+    display: flex;
+    justify-content: space-between;
+}
+#index_container #index_section .section01 .best_movie > ul >li{
+    width: 248px;
+    height: 400px;
+}
+#index_container #index_section .section01 .best_movie > ul >li .movie_post{
+    width: 248px;
+    height: 350px;
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+}
+#index_container #index_section .section01 .best_movie > ul >li .movie_post > img{
+    width: 100%;
+    height: 100%;
+}
+/* 영화 정보 */
+#index_container #index_section .section01 .best_movie > ul >li .movie_post .movie_info{
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.7);
+    width: 100%;
+    height: 100%;
+    color: #fff;
+    padding: 20px;
+    opacity: 0;
+    transition: 0.2s;
+}
+/* 영화 정보 호버 */
+#index_container #index_section .section01 .best_movie > ul >li .movie_post:hover .movie_info{
+    opacity: 1;
+    cursor: pointer;
+}
+/* 영화 정보 내용 텍스트 */
+#index_container #index_section .section01 .best_movie > ul >li .movie_post .movie_info p{
+    display: inline-block;
+    height: 250px;
+    width: 100%;
+    border-bottom: 2px solid #ccc;
+    text-align: left;
+    line-height: 25px;
+}
+/* 영화 정보 관람평 */
+#index_container #index_section .section01 .best_movie > ul >li .movie_post .movie_info strong{
+    line-height: 80px;
+}
+/* 영화 정보 평점 */
+#index_container #index_section .section01 .best_movie > ul >li .movie_post .movie_info strong span{
+    color: aqua;
+    margin-left: 5px;
+    font-size: 25px;
+}
+/* 포스터 아래 버튼 */
+#index_container #index_section .section01 .best_movie > ul >li .movie_btn{
+    width: 100%;
+    padding: 10px 0;
+    display: flex;
+    justify-content: space-between;
+}
+#index_container #index_section .section01 .best_movie > ul >li .movie_btn a{
+    border-radius: 5px;
+    color: #fff;
+    height: 36px;
+    display: inline-block;
+    line-height: 34px;
+}
+#index_container #index_section .section01 .best_movie > ul >li .movie_btn a:nth-child(1){
+    border: 1px solid #fff;
+    width: 80px;
+}
+#index_container #index_section .section01 .best_movie > ul >li .movie_btn a:nth-child(1).active{
+    border: none;
+    background-color: #fff;
+    color: #000;
+}
+#index_container #index_section .section01 .best_movie > ul >li .movie_btn a:nth-child(1).active span{
+    color: red;
+    font-weight: bold;
+    font-size: 18px;
+}
+#index_container #index_section .section01 .best_movie > ul >li .movie_btn a:nth-child(2){
+    background-color: #037b94;
+    width: 160px;
+}
+#index_container #index_section .section01 #mouse_icon{
+    position: absolute;
+    bottom: 40px;
+    left: 50%;
+    transform: translateX(-50%);
+    transition: ease 1s;/* 가속 곡선 */
+    
+}
+
+/* 섹션 02 큐레이션  배경 */
+#index_container #index_section .section02{
+    background-color: #503396;
+    width: 100%;
+    height: 840px;
+}
+
+#index_container #index_section .section02 .curation{
+    width: 1100px;
+    margin: 0 auto;
+    padding: 30px;
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+}
+/* 큐레이션 영역 제목 */
+#index_container #index_section .section02 .curation h2{
+    color: #fff;
+    font-size: 30px;
+    margin-bottom: 30px;
+    width: 100%;
+}
+/* 큐레이션 더보기 */
+#index_container #index_section .section02 .curation > a{
+    color: #aaa;
+    position: absolute;
+    top: 45px;
+    right: 30px;
+}
+#index_container #index_section .section02 .curation .curation_left{
+    width: 300px;
+    position: relative;
+    margin-right: 50px;
+}   
+#index_container #index_section .section02 .curation .curation_left ul li p{
+    border-radius: 10px;
+    overflow: hidden;
+    width: 100%;
+}
+#index_container #index_section .section02 .curation .curation_left ul li p img{
+    width: 100%;
+    height: 430px;
+}
+#index_container #index_section .section02 .curation .curation_left ul li span{
+    position: absolute;
+    top: -10px;
+    left: -10px;
+}
+#index_container #index_section .section02 .curation .curation_left ul li a{
+    display: inline-block;
+    width: 146px;
+    height: 50px;
+    text-align: center;
+    padding: 15px;
+    margin-top: 10px;
+    border-radius: 5px;
+    color: #fff;
+    font-size: 18px;
+}
+/* 큐레이션 왼쪽 하단 버튼 */
+#index_container #index_section .section02 .curation .curation_left ul li a:nth-child(1){
+    border: 1px solid #fff;
+}
+#index_container #index_section .section02 .curation .curation_left ul li a:nth-child(2){
+    background-color: #037b94;
+}
+#index_container #index_section .section02 .curation .curation_right{ 
+    width: 680px;
+    height: 620px;
+    color: #fff;
+}
+#index_container #index_section .section02 .curation .curation_right > p{
+    font-size: 20px;
+    font-weight: 400;
+    margin-bottom: 10px;
+}
+#index_container #index_section .section02 .curation .curation_right .curation_title{
+    font-size: 30px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #fff;
+    padding-bottom: 30px;
+}
+#index_container #index_section .section02 .curation .curation_right .curation_info{
+    display: inline-block;
+    line-height: 30px;
+    width: 100%;
+    height: 220px;
+}
+#index_container #index_section .section02 .curation .curation_right .curation_list{
+    width: 100%;
+    padding-top: 30px;
+    margin-top: 20px;
+}
+#index_container #index_section .section02 .curation .curation_right .curation_list ul{
+    display: flex;
+}
+#index_container #index_section .section02 .curation .curation_right .curation_list ul li{
+    position: relative;
+    width: 150px;
+    margin-right: 20px;
+}
+#index_container #index_section .section02 .curation .curation_right .curation_list ul li >p{
+    position: absolute;
+    left: 10px;
+    top: -10px;
+    
+}
+#index_container #index_section .section02 .curation .curation_right .curation_list ul li > a{
+    display: inline-block;
+    width: 100%;
+    height: 210px;
+    margin-bottom: 10px;
+    overflow: hidden;
+    border-radius: 5px;
+}
+#index_container #index_section .section02 .curation .curation_right .curation_list ul li > a img{
+    width: 100%;
+}
+#index_container #index_section .section02 .curation .curation_right .curation_list ul li >span{
+    font-size: 14px;
+    
+    text-align: center;
+}
+#index_container #index_section .section03{
+    background-color: #fff;
+    width: 100%;
+    padding-bottom: 30px;
+}
+#index_container #index_section .section03 .swipe{
+    width: 1100px;
+    margin: 0 auto;
+    position: relative;
+}
+#index_container #index_section .section03 .swipe .swipe_title h2{
+    font-size: 30px;
+    color: #503396;
+    font-weight: 500;
+    padding: 20px 0;
+}
+#index_container #index_section .section03 .swipe .swipe_menu{
+    width: 100%;
+    overflow: hidden;
+    transition: 0.5s;
+}
+#index_container #index_section .section03 .swipe .swipe_menu > ul{
+    display: flex;
+    width: 2000px;
+    float: left;/* 위치 조절해도 overflow:hidden이되게 하려고 */
+    margin-left: 0px;/* 플롯 위치조절을 위해 */
+    transition: 0.5s;
+}
+#index_container #index_section .section03 .swipe .swipe_menu > ul > li{
+    width: 170px;
+    height: 170px;
+    overflow: hidden;
+    margin-right: 15px;
+    border-radius: 10px;
+    position: relative;
+}
+#index_container #index_section .section03 .swipe .swipe_menu > ul > li a img{
+    width: 170px;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+#index_container #index_section .section03 .swipe .swipe_menu > ul > li:hover a img{
+    /* top: -100%; */
+    transform: translateY(-50%);
+}
+#index_container #index_section .section03 .swipe #swipe_left_bth,
+#index_container #index_section .section03 .swipe #swipe_right_bth{
+    position: absolute;
+    top: 65%;
+    transform: translateY(-50%);
+    border: none;
+    background-color: #fff;
+    cursor: pointer;
+}
+#index_container #index_section .section03 .swipe #swipe_left_bth{
+    right: 1150px;
+}
+#index_container #index_section .section03 .swipe #swipe_right_bth{
+    left: 1150px;
+}
+/* 섹션 3의 공지사항 영역 */
+#index_container #index_section .section03 .notification{
+    width: 1920px;
+    margin: 30px auto 0;
+    border-top: 1px solid #ccc;
+    border-bottom: 1px solid #ccc;
+    padding: 10px 410px 8px;
+    display: flex;
+    justify-content: space-around;
+    
+    
+}
+#index_container #index_section .section03 .notification .notification_menu{
+    width: 702px;
+    height: 26px;
+    overflow: hidden;
+}
+#index_container #index_section .section03 .notification .notification_menu #notification_list{
+    margin-top: -0px;/* 이동할 마진 26px 씩 */
+    transition: 0.3s;
+}
+#index_container #index_section .section03 .notification .notification_menu #notification_list strong{
+    font-weight: 600;
+    color: #037b94;
+}
+
+#index_container #index_section .section03 .notification #notification_list a{
+    display: inline-block;
+    width: 700px;
+    margin-bottom: 10px;
+    position: relative;
+}
+#index_container #index_section .section03 .notification #notification_list a > span{
+    position: absolute;
+    right: 0px;
+}
+/* 섹션 영역 끝 ----------------------------------------------------------------------*/
+
+/* 푸터 영역 시작 */
+#index_container #index_footer{
+    background-color: rgb(226, 226, 226);
+}
+
+#index_container .footer-box{
+    background-color: rgb(226, 226, 226);
+    width: 1100px;
+    margin: 0 auto;
+    padding-top: 10px;
+    height: 180px;
+    position: relative;
+}
+#index_container .footer-box .footer-top{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 0;
+    margin-bottom: 10px;
+}
+#index_container .footer-box .footer-top .footer-top-left{
+    display: flex;
+    gap: 15px;
+}
+#index_container .footer-box .footer-top .footer-top-left .footer-top-a-bold{
+    font-weight: 600;
+}
+#index_container .footer-box .footer-top a{
+    color: #333;
+    font-size: 14px;
+}
+#index_container .footer-box .footer-top .footer-top-right button{
+    padding: 5px 15px;
+    border-radius: 20px;
+    border: 1px solid rgb(212, 212, 212);
+    color: #333;
+    cursor: pointer;
+}
+#index_container .footer-box .footer-top .footer-top-right button i{
+    color: #606060;
+    margin-right: 3px;
+}
+#index_container .footer-box .footer-bottom{
+    display: flex;
+    justify-content: space-between;
+}
+#index_container .footer-box .footer-bottom img{
+    height: 50px;
+}
+#index_container .footer-box .footer-bottom p{
+    display: inline-block;
+    font-size: 12px;
+    margin-left: 20px;
+    color: #333;
+}
+#index_container .footer-box .footer-bottom .footer-bottom-right{
+    display: flex;
+    gap: 12px;
+
+}
+#index_container .footer-box .footer-bottom .footer-bottom-right i{
+    font-size: 24px;
+    background-color: rgb(168, 168, 168);
+    border-radius: 50%;
+    padding-top: 8px;
+    width: 38px;
+    height: 38px;
+    color: white;
+}
+/* 푸터 영역 끝 */
+
+/* 푸터 토글 */
+.footer-toggle-on{
+    display: none;
+    position: fixed;
+    background-color: #333;
+    width: 100%;
+    bottom: 180px;
+    left: 0;
+    height: 760px;
+}
+.footer-toggle-on.active{
+    display: block;
+    position: absolute;
+    z-index: 20;
+}
+.footer-toggle-on .footer-toggle-container{
+    width: 1100px;
+    margin: 0px auto;
+    padding-bottom: 40px;
+}
+.footer-toggle-on .footer-toggle-container .footer-toggle-top{
+    display: flex;
+    justify-content: space-between;
+    padding-top: 40px;
+}
+.footer-toggle-on .footer-toggle-container .footer-toggle-top h1{
+    font-size: 30px;
+    font-weight: 400;
+    letter-spacing: -1px;
+    color: white;
+}
+.footer-toggle-on .footer-toggle-container .footer-toggle-top a i{
+    font-size: 28px;
+    height: 40px;
+    width: 40px;
+    padding-top: 6px;
+    border-radius: 50%;
+    background-color: #4f4f4f;
+    color: white;
+}
+.footer-toggle-on .footer-toggle-container .footer-toggle-bottom{
+    border: 1px solid rgb(67, 67, 67);
+    width: 1100px;
+    padding: 40px;
+    margin-top: 30px;
+}
+.footer-toggle-on .footer-toggle-container .footer-toggle-bottom li{
+    display: flex;
+}
+.footer-toggle-on .footer-toggle-container .footer-toggle-bottom li p{
+    width: 150px;
+    color: white;
+}
+.footer-toggle-on .footer-toggle-container .footer-toggle-bottom li .location{
+    width: 940px;
+    margin-bottom: 25px;
+}
+.footer-toggle-on .footer-toggle-container .footer-toggle-bottom li .location a{
+    margin-right: 15px;
+    font-size: 17px;
+    color: gray;
+}
+.footer-toggle-on .footer-toggle-container .footer-toggle-bottom li .location a:hover{
+    color: rgb(1, 205, 212);
+    text-decoration: underline;
+}
+/* 헤더 토글 */
+/* 헤더 1번 토글 */
+.header-toggle-1-on{
+    display:none;
+    background-color: #333;
+    position: absolute;
+    top: 86px;
+    left: 0;
+}
+.header-toggle-1-on.active{
+    display: block;
+    z-index: 100;
+    position: absolute;
+    width: 100%;
+}
+/* 헤더 1번 토글 컨테이너 */
+.header-toggle-1-on .header-toggle-1-container{
+    display: flex;
+    gap: 29px;
+    flex-wrap: wrap;
+    width: 1100px;
+    margin: 0 auto;
+    position: relative;
+}
+.header-toggle-1-on .header-toggle-1-container p{
+    width: 158px;
+}
+/* 헤더 1번 토글 h */
+.header-toggle-1-on .header-toggle-1-container h2{
+    position: absolute;
+    font-size: 30px;
+    font-weight: 400;
+    letter-spacing: -1px;
+    color: white;
+    padding-top: 40px;
+}
+.header-toggle-1-on .header-toggle-1-container .header-toggle-1-listbox1{
+    text-align: center;
+    padding-top: 100px;
+}
+.header-toggle-1-on .header-toggle-1-container .header-toggle-1-listbox2{
+    text-align: center;
+    padding-top: 100px;
+}
+.header-toggle-1-on .header-toggle-1-container .header-toggle-1-listbox3{
+    text-align: center;
+    padding-top: 100px;
+}
+.header-toggle-1-on .header-toggle-1-container .header-toggle-1-listbox4{
+    text-align: center;
+    padding-top: 100px;
+}
+.header-toggle-1-on .header-toggle-1-container .header-toggle-1-listbox5{
+    text-align: center;
+    padding-top: 100px;
+}
+.header-toggle-1-on .header-toggle-1-container .header-toggle-1-listbox6{
+    text-align: center;
+    padding-top: 100px;
+    padding-bottom: 230px;
+}
+.header-toggle-1-on .header-toggle-1-container .header-toggle-1-listbox7{
+    text-align: center;
+    position: absolute;
+    top: 400px;
+}
+.header-toggle-1-on .header-toggle-1-container .header-toggle-1-listbox8{
+    text-align: center;
+    position: absolute;
+    top: 400px;
+    left: 188px;
+}
+.header-toggle-1-on .header-toggle-1-container .header-toggle-1-listbox9{
+    text-align: center;
+    margin-bottom: 100px;
+    position: absolute;
+    top: 400px;
+    left: 376px;
+}
+.header-toggle-1-on .header-toggle-1-container .header-toggle-1-listbox10{
+    text-align: center;
+    position: absolute;
+    top: 400px;
+    left: 564px;
+}
+.header-toggle-1-on .header-toggle-1-container .listbox-title{
+    margin: 20px 0;
+    padding: 10px 0;
+    font-size: 22px;
+    color: white;
+    border-top: 1px solid rgb(80, 80, 80);
+    border-bottom: 1px solid rgb(80, 80, 80);
+}
+.header-toggle-1-on .header-toggle-1-container .listbox-list li{
+    margin: 15px 0;
+}
+.header-toggle-1-on .header-toggle-1-container .listbox-list li a{
+    font-size: 16px;
+    color: white;
+    font-weight: 300;
+}
+.header-toggle-1-on .header-toggle-1-container .listbox-list li a:hover{
+    color: rgb(1, 205, 212);
+    text-decoration: underline;
+}
+/* 헤더 2번 토글 */
+.header-toggle-2-on{
+    display: none;
+    background-color: #352461;
+    height: 400px;
+    position: absolute;
+    top: 86px;
+    left: 0;
+}
+.header-toggle-2-on.active{
+    display: block;
+    position: absolute;
+    width: 100%;
+    z-index: 10;
+}
+.header-toggle-2-on .header-toggle-2-container{
+    margin: 0 auto;
+    width: 1100px;
+    padding-top: 60px;
+}
+.header-toggle-2-on .header-toggle-2-container button{
+    cursor: pointer;
+    font-size: 16px;
+    margin-right: 30px;
+    background-color: transparent;
+    color: white;
+    border: none;
+}
+/* 플렉스 박스 */
+.header-toggle-2-on .header-toggle-2-container .header-toggle-2-flexbox{
+    display: flex;
+}
+
+.header-toggle-2-on .header-toggle-2-container .header-toggle-2-left{
+    display: flex;
+    margin-bottom: 80px;
+}
+.header-toggle-2-on .header-toggle-2-container .header-toggle-2-left img{
+    margin-top: 40px;
+    width: 150px;
+}
+.header-toggle-2-on .header-toggle-2-container .header-toggle-2-left ol{
+    margin-left: 80px;
+    margin-top: 30px;
+}
+.header-toggle-2-on .header-toggle-2-container .header-toggle-2-left ol li{
+    cursor: pointer;
+    font-size: 18px;
+    list-style: decimal;
+    color: white;
+    margin: 15px 0;
+}
+.header-toggle-2-on .header-toggle-2-container .header-toggle-2-left ol li:hover{
+    text-decoration: underline;
+}
+.header-toggle-2-on .header-toggle-2-container .header-toggle-2-right{
+    position: absolute;
+    right: -150px;
+    margin-top: 110px;
+    position: relative;
+    text-align: left;
+}
+.header-toggle-2-on .header-toggle-2-container .header-toggle-2-right input{
+    background-color: transparent;
+    border: none;
+    border-bottom: 1px solid white;
+    padding: 20px;
+    padding-right: 120px;
+    caret-color: white;
+    color: white;
+}
+.header-toggle-2-on .header-toggle-2-container .header-toggle-2-right input:focus{
+    outline: none;
+}
+.header-toggle-2-on .header-toggle-2-container .header-toggle-2-right a i{
+    color: white;
+    font-size: 20px;
+    position: absolute;
+    top: 25px;
+    right: 20px;
+}
+.header-toggle-2-on .header-toggle-2-container .header-toggle-2-right input::placeholder{
+    color: white;
+}
+/* 헤더 3번 토글 */
+.header-toggle-3-on{
+    display: none;
+    background-color: #333;
+    position: absolute;
+    top: 86px;
+    left: 0;
+    border-bottom: 1px solid #fff;
+}
+.header-toggle-3-on.active{
+    display: block;
+    z-index: 110;
+    position: absolute;
+    width: 100%;
+}
+.header-toggle-3-on .header-toggle-3-container{
+    width: 1100px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 25px 0;
+}
+.header-toggle-3-on .header-toggle-3-container p{
+    color: white;
+    margin-bottom: 15px;
+}
+.header-toggle-3-on .header-toggle-3-container button{
+    border: 1px solid white;
+    border-radius: 5px;
+    padding: 4px 30px;
+    background-color: transparent;
+    color: white;
+    font-size: 16px;
+    margin-right: 10px;
+    cursor: pointer;
+}
+.header-toggle-3-on .header-toggle-3-container a{
+    color: rgb(176, 176, 176);
+    font-size: 13px;
+    text-decoration: underline;
+}
